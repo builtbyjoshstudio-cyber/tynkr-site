@@ -62,7 +62,7 @@
       "@id": "https://tynkr.builtbyjoshstudio.com/#website",
       "name": "Tynkr Tools & Co",
       "url": "https://tynkr.builtbyjoshstudio.com/",
-      "description": "Five local-first desktop apps for Windows — Ledger, Vault, Hearth, Forge, and Inkpress. Ordinary files on your PC; no cloud, accounts, or fees.",
+      "description": "Five local-first Windows 10/11 (64-bit) desktop apps — Ledger, Vault, Hearth, Forge, and Inkpress. Ordinary files on your PC; one-time Microsoft Store purchase with no subscriptions or accounts.",
       "inLanguage": "en-US",
       "publisher": {
         "@id": "https://builtbyjoshstudio.com/#organization"
@@ -108,7 +108,7 @@
       "@type": "SoftwareApplication",
       "@id": "https://tynkr.builtbyjoshstudio.com/inkpress/#app",
       "name": "Tynkr Inkpress",
-      "operatingSystem": "Windows 10 version 2004 (build 19041) or later (x64)",
+      "operatingSystem": "Windows 10/11 (64-bit, Windows 10 version 2004 build 19041 or later)",
       "applicationCategory": "DesignApplication",
       "description": "Format manuscripts into EPUB 3 ebooks, KDP paperback print PDFs, and author-site web pages with live previews. Local-first Windows desktop app.",
       "url": "https://tynkr.builtbyjoshstudio.com/inkpress/",
@@ -121,11 +121,11 @@
         "https://tynkr.builtbyjoshstudio.com/assets/screens/inkpress-06-trim-paper-kdp-preflight.png"
       ],
       "featureList": [
-        "Imports Word (.docx/.doc), Google Docs (.odt/.docx), PDF, Markdown, and plain text without modifying originals",
-        "Exports EPUB 3 ebooks, KDP paperback print PDFs, author-site web pages, and delivery ZIPs",
-        "Clean, Styled, and three framed editions (Ashveil, Systemfall, Sootline)",
-        "Live print and ebook previews with KDP preflight checks",
-        "Front and back matter builder, typographic or custom ebook covers, and .inkpress.json sidecar settings"
+        "Imports .docx, .doc, .odt, .pdf, .md, and .txt without modifying originals (auto-reloads on save)",
+        "Exports EPUB 3 (generated typographic or custom JPG/PNG/SVG cover), Print Interior (HTML + KDP Print PDF via Edge/Chrome + Paged.js), Author-site Web Reader page, and Delivery/Buyer ZIP",
+        "5 Book Looks: Clean, Styled, and 3 Framed Editions (Ashveil, Systemfall, Sootline) with SVG ornamental frames",
+        "6 custom SIL OFL font pairings + Edition default, drop caps, page borders, and 8 accent color presets",
+        "5 KDP trim sizes, White/Cream paper, Large Print (16pt), live page count/spine/gutter, 9 Front & Back Matter sections, and preflight checks with click-to-jump"
       ],
       "publisher": {
         "@id": "https://builtbyjoshstudio.com/#organization"
@@ -139,26 +139,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Which manuscript formats can Inkpress open, and does it change my file?",
+          "name": "Which manuscript formats can Inkpress open, and does it modify my file?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Inkpress opens Word (.docx or .doc), Google Docs (.odt or .docx download), PDF, Markdown and plain-text files. Your original manuscript is never modified — when you save changes in your usual editor, Inkpress reloads the manuscript automatically, and saves each book's layout settings in a .inkpress.json sidecar file next to it."
+            "text": "Inkpress opens .docx, .doc, .odt, .pdf, .md, and .txt files. Your original manuscript is never modified — when you save changes in your editor, Inkpress auto-reloads it and saves each book's layout settings in a .inkpress.json file next to the manuscript."
           }
         },
         {
           "@type": "Question",
-          "name": "How does Inkpress handle privacy, internet access and SmartScreen?",
+          "name": "How does Inkpress handle privacy, internet access, and SmartScreen?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Inkpress has no account, no telemetry and no analytics, and it sends nothing to us. The app's own code makes no network connections, with one exception: when you make a print PDF, any image your manuscript links to on the web is downloaded from the site that hosts it so it appears in the PDF (that site can see your IP address). The live preview loads nothing from the internet, and the EPUB leaves web images out — use images stored on your PC to avoid any connection. The window uses the Microsoft Edge WebView2 Runtime, which sends diagnostic data to Microsoft under your Windows diagnostic-data settings and includes Microsoft Defender SmartScreen, and print PDF export runs Microsoft Edge or Google Chrome in the background under their own privacy terms."
+            "text": "Inkpress has no account, no telemetry, no analytics, and sends no crash reports to Built by Josh Studio LLC. The app's own code makes no network connections, with one exception: when exporting a print PDF, any remote image linked from the web in your manuscript is fetched so it appears in the PDF (use local images on your PC to avoid any connection). Live preview loads nothing from the web. The window uses Microsoft Edge WebView2 (which follows your Windows diagnostic-data settings and includes Microsoft Defender SmartScreen), and print PDF export runs local Microsoft Edge or Google Chrome under their own privacy terms."
           }
         },
         {
           "@type": "Question",
-          "name": "Where are my files stored, and are they encrypted?",
+          "name": "Where are my files stored, are they encrypted, and who owns the exports?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Preferences, your recent-books list, the sample book and default exports stay in Documents\\Tynkr Inkpress, and each book's settings live in a .inkpress.json file next to its manuscript. These are ordinary files protected by your Windows account — Inkpress does not encrypt them, and uninstalling Inkpress does not remove them."
+            "text": "App storage lives in Documents\\Tynkr Inkpress alongside a per-book .inkpress.json file next to each manuscript (note: Windows may auto-sync Documents to OneDrive). Inkpress has no encryption or password lock; these are ordinary files protected by your Windows account, and uninstalling Inkpress leaves them in place. You keep 100% ownership of your exported books (bundled SIL OFL fonts cannot be sold standalone)."
           }
         },
         {
@@ -166,23 +166,23 @@
           "name": "What are the Windows requirements?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Windows 10 version 2004 (build 19041) or later on 64-bit (x64) Windows, with a display that fits a 1100 × 720 window (English-language interface). The UI uses Microsoft Edge WebView2 (preinstalled on Windows 11 and most Windows 10 PCs), and print PDF export uses Microsoft Edge (included with Windows) or Google Chrome. Other export formats need no browser."
+            "text": "Windows 10/11 64-bit (x64) desktop (Windows 10 version 2004, build 19041 or later), English-language UI only. The window uses Microsoft Edge WebView2, and print PDF export uses local Microsoft Edge or Google Chrome with Paged.js. Other export formats need no browser."
           }
         },
         {
           "@type": "Question",
-          "name": "Does Inkpress write, edit, or build full paperback cover wraps?",
+          "name": "What does Inkpress NOT do?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Inkpress lays out your book — it does not write, edit or proofread your prose, and it does not create full wraparound paperback covers. It can generate a typographic ebook cover from your title and author (or use your own JPG, PNG or SVG cover), and gives you estimated page count, spine width and inside gutter while you format. Always check the final print PDF in KDP's own previewer before publishing."
+            "text": "Inkpress lays out your book — it does not write, edit, or proofread your text, it does not create full wraparound paperback covers, it does not export DOCX, MOBI, or KPF files, and it makes no guarantee of KDP acceptance. It generates a typographic ebook cover (or uses your JPG, PNG, or SVG cover) and estimates page count, spine width, and gutter; always inspect the final print PDF in KDP's own previewer before publishing."
           }
         },
         {
           "@type": "Question",
-          "name": "Is there a subscription or in-app upgrade?",
+          "name": "Is there a subscription or in-app purchase?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Tynkr Inkpress is coming soon to the Microsoft Store as a one-time purchase with every edition, font pairing, border option and export format included. Bug fixes are always free; major version upgrades are a separate purchase. There are no in-app purchases, no license keys to enter and no recurring billing; updates arrive through the Microsoft Store."
+            "text": "No. Tynkr Inkpress is coming soon to the Microsoft Store as a one-time purchase — a single complete tier with all 5 book looks, font pairings, border options, accent presets, and export formats included. There are no subscriptions, no accounts, no sign-in, no ads, no in-app purchases, and no free trials; updates arrive through the Microsoft Store."
           }
         }
       ],
@@ -221,7 +221,7 @@
           <h1>Tynkr<br>Inkpress</h1>
         </div>
       </div>
-      <p class="hero-sub">Skip Mac-only book formatters and cloud-locked layout subscriptions. Turn your manuscript into an EPUB 3 ebook, KDP paperback print PDF, and author-site web page with live previews — right on your Windows PC.</p>
+      <p class="hero-sub">Skip cloud-locked layout subscriptions and platform-locked book formatters. Turn your manuscript into an EPUB 3 ebook, KDP paperback print PDF (Paged.js), author-site web reader page, and buyer ZIP with live previews — right on your Windows 10/11 PC.</p>
       <div class="hero-cta">
         <a class="btn primary" href="#beta">Get notified <span class="arr">→</span></a>
         <a class="btn ghost" href="/">See all five apps</a>
@@ -261,59 +261,60 @@
         <h2>What it does.</h2>
         <span class="tag">Features</span>
       </div>
+      <p class="mock-note reveal">Feature preview cards use illustrative sample data.</p>
 
       <div class="featrow reveal">
         <div class="ftext">
           <span class="eyebrow">One manuscript, all outputs</span>
           <h3>Manuscript to publish-ready files</h3>
-          <p>Open a Word (.docx or .doc), Google Docs (.odt or .docx download), PDF, Markdown or plain-text file — your original file is never modified, and Inkpress reloads it when you save in your usual editor. Press Format book (F5) to build an EPUB 3 ebook, a print interior (HTML and PDF), an author-site web page with search and social metadata (or borrow your site’s navigation, footer and stylesheets), and a delivery ZIP with every built file plus DELIVERY-NOTES.txt.</p>
+          <p>Open <code>.docx</code>, <code>.doc</code>, <code>.odt</code>, <code>.pdf</code>, <code>.md</code>, or <code>.txt</code> files without altering your original — Inkpress auto-reloads when your draft updates. Press <code>F5</code> to export an EPUB 3 ebook, a Print Interior (HTML + KDP Print PDF via local Edge/Chrome and Paged.js), an Author-site Web Reader page, and a Delivery / Buyer ZIP.</p>
         </div>
-        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Ebook (EPUB 3)</div><div class="ss">Kindle, Kobo &amp; Apple Books</div></div><span class="badge pos"><span class="d"></span>.epub</span></div><div class="mini"><div><div class="tt">Print interior (HTML &amp; PDF)</div><div class="ss">KDP paperback trim · paginated</div></div><span class="badge acc"><span class="d"></span>.pdf</span></div><div class="mini"><div><div class="tt">Author-site web page &amp; delivery ZIP</div><div class="ss">Schema.org, Open Graph + DELIVERY-NOTES.txt</div></div><span class="badge plain"><span class="d"></span>.html / .zip</span></div></div>
+        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Ebook (EPUB 3)</div><div class="ss">Generated typographic or JPG/PNG/SVG cover</div></div><span class="badge pos"><span class="d"></span>.epub</span></div><div class="mini"><div><div class="tt">Print Interior (HTML &amp; PDF)</div><div class="ss">Paged.js · local Edge/Chrome PDF export</div></div><span class="badge acc"><span class="d"></span>.pdf</span></div><div class="mini"><div><div class="tt">Web Reader page &amp; Buyer ZIP</div><div class="ss">Author-site page + complete delivery ZIP</div></div><span class="badge plain"><span class="d"></span>.html / .zip</span></div></div>
       </div>
 
       <div class="featrow flip reveal">
         <div class="ftext">
-          <span class="eyebrow">Editions &amp; typography</span>
-          <h3>Choose a look</h3>
-          <p>Start with Clean (house typography, plain headings) or Styled (drop caps, chapter numbers, rules and ornamental scene breaks), or pick one of three framed editions: Ashveil (warm bronze double frame, classic serif), Systemfall (slate-blue geometric frame, monospace headings) or Sootline (high-contrast noir frame, heavy grotesk headings). Framed editions add a vector (SVG) ornamental rule at each chapter opening, a bordered page frame and a typographic scene break — no stock or generated illustrations. Fine-tune page borders, accent colors, drop caps and six font pairings (pairings with bundled open-license fonts embed them in your EPUB).</p>
+          <span class="eyebrow">5 Book Looks · Typography</span>
+          <h3>Choose a look and typography</h3>
+          <p>Pick from 5 Book Looks: Clean, Styled, and 3 Framed Editions — Ashveil, Systemfall, and Sootline — built with SVG ornamental rules and frames (no stock or AI art). Customize with 6 custom SIL OFL font pairings plus Edition default, drop caps, page borders, and 8 accent presets.</p>
         </div>
-        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Ashveil</div><div class="ss">Warm bronze double frame · classic serif</div></div><span class="badge acc"><span class="d"></span>Framed</span></div><div class="mini"><div><div class="tt">Systemfall</div><div class="ss">Slate-blue geometric frame · mono headings</div></div><span class="badge acc"><span class="d"></span>Framed</span></div><div class="mini"><div><div class="tt">Sootline</div><div class="ss">High-contrast noir frame · heavy grotesk</div></div><span class="badge acc"><span class="d"></span>Framed</span></div><div class="klabel"><span>also included</span><b>Clean · Styled · 6 font pairings</b></div></div>
+        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Ashveil · Systemfall · Sootline</div><div class="ss">3 framed looks · SVG rules &amp; borders</div></div><span class="badge acc"><span class="d"></span>Framed</span></div><div class="mini"><div><div class="tt">Clean &amp; Styled</div><div class="ss">6 custom SIL OFL pairings + Edition default</div></div><span class="badge plain"><span class="d"></span>Typography</span></div><div class="klabel"><span>styling options</span><b>Drop caps · borders · 8 accent presets</b></div></div>
       </div>
 
       <div class="featrow reveal">
         <div class="ftext">
           <span class="eyebrow">Live previews &amp; workflow</span>
-          <h3>Live print and ebook previews</h3>
-          <p>Check paginated print spreads live as you change settings, or switch to the ebook view at e-reader, tablet and phone sizes with paper, sepia and night screens. Drag and drop a manuscript, cover image or output folder onto the window, explore the built-in sample story first, switch between light and dark themes (the first launch matches Windows), and work fast with the command palette (Ctrl+K) and Format book (F5).</p>
+          <h3>Live print spread and ebook previews</h3>
+          <p>Inspect paginated print spreads alongside Paper, Sepia, and Night ebook previews as you adjust layout controls. Drag and drop manuscripts, test the built-in sample story first, and move quickly with <code>Ctrl+K</code> and <code>F5</code>.</p>
         </div>
-        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Print spread preview</div><div class="ss">Two-page spreads · thumbnails · Fit / 100% / 150%</div></div><span class="badge acc"><span class="d"></span>Print</span></div><div class="mini"><div><div class="tt">Ebook preview</div><div class="ss">E-reader, tablet &amp; phone · Paper / Sepia / Night</div></div><span class="badge plain"><span class="d"></span>Ebook</span></div><div class="klabel"><span>shortcuts</span><b>Ctrl+K command palette · F5 Format book</b></div></div>
+        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Print spread preview</div><div class="ss">Live paginated spreads with page/spine estimates</div></div><span class="badge acc"><span class="d"></span>Print</span></div><div class="mini"><div><div class="tt">Ebook preview</div><div class="ss">Paper · Sepia · Night modes</div></div><span class="badge plain"><span class="d"></span>Ebook</span></div><div class="klabel"><span>workflow</span><b>Drag-and-drop · Ctrl+K · F5 · Sample story</b></div></div>
       </div>
 
       <div class="featrow flip reveal">
         <div class="ftext">
           <span class="eyebrow">KDP paperback print</span>
-          <h3>Print for KDP paperbacks</h3>
-          <p>Format for KDP trim sizes — 6 × 9, 5.5 × 8.5, 5.25 × 8, 5 × 8 and 6.14 × 9.21 inches — with white or cream paper stock and a 16 pt large-print layout. Estimated page count, spine width and inside gutter update while you work. Print PDF export uses Microsoft Edge, which comes with Windows, or Google Chrome; always check the final PDF in KDP’s own previewer before you publish.</p>
+          <h3>Print trims, paper stock, and Large Print</h3>
+          <p>Format across 5 KDP trim sizes — <code>6 × 9</code>, <code>5.5 × 8.5</code>, <code>5.25 × 8</code>, <code>5 × 8</code>, and <code>6.14 × 9.21 in</code> — with White or Cream paper and a Large Print (16pt) option, updating live page count, spine width, and gutter estimates as you work. Always verify your final PDF in KDP’s previewer.</p>
         </div>
-        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">6 × 9 in · Cream paper</div><div class="ss">6 pp (estimated) · spine 0.01"</div></div><span class="badge acc"><span class="d"></span>Trim</span></div><div class="mini"><div><div class="tt">Large print (16 pt)</div><div class="ss">5.5 × 8.5 · 5.25 × 8 · 5 × 8 · 6.14 × 9.21 in</div></div><span class="badge plain"><span class="d"></span>KDP trims</span></div><div class="klabel"><span>PDF engine</span><b>Microsoft Edge or Google Chrome</b></div></div>
+        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">5 KDP trim sizes</div><div class="ss">6×9 · 5.5×8.5 · 5.25×8 · 5×8 · 6.14×9.21 in</div></div><span class="badge acc"><span class="d"></span>Trim</span></div><div class="mini"><div><div class="tt">White/Cream paper · Large Print (16pt)</div><div class="ss">Live page count, spine width &amp; gutter</div></div><span class="badge plain"><span class="d"></span>Print</span></div><div class="klabel"><span>PDF engine</span><b>Paged.js + local Edge or Chrome</b></div></div>
       </div>
 
       <div class="featrow reveal">
         <div class="ftext">
-          <span class="eyebrow">Front &amp; back matter · Covers</span>
+          <span class="eyebrow">9 Front &amp; Back Matter sections · Covers</span>
           <h3>Every part of the finished book</h3>
-          <p>Fill in dedication, epigraph, copyright page, content note, an “also by” list, acknowledgments, about the author, a newsletter sign-up link and a teaser for your next book. Build a typographic ebook cover generated from your title and author, or add your own JPG, PNG or SVG cover.</p>
+          <p>Configure 9 Front &amp; Back Matter sections across your edition, and pair your manuscript with either a generated typographic ebook cover or your own JPG, PNG, or SVG cover artwork.</p>
         </div>
-        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Front matter</div><div class="ss">Dedication · Epigraph · Content note · Copyright · Also by</div></div><span class="badge pos"><span class="d"></span>Included</span></div><div class="mini"><div><div class="tt">Back matter</div><div class="ss">Acknowledgments · About the author · Newsletter · Next-book teaser</div></div><span class="badge pos"><span class="d"></span>Included</span></div><div class="klabel"><span>ebook cover</span><b>Generated typographic or JPG / PNG / SVG</b></div></div>
+        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">9 Front &amp; Back Matter sections</div><div class="ss">Included inside the formatter</div></div><span class="badge pos"><span class="d"></span>Included</span></div><div class="klabel"><span>ebook cover</span><b>Generated typographic or JPG / PNG / SVG</b></div></div>
       </div>
 
       <div class="featrow flip reveal">
         <div class="ftext">
           <span class="eyebrow">Preflight checks</span>
-          <h3>Catch problems before you upload</h3>
-          <p>Preflight checks flag missing book details, very small cover images, low-resolution or missing interior images, repeated words such as “the the”, leftover TODO and TK notes, duplicate chapter titles, and books estimated to fall below KDP’s 24-page paperback minimum. Click a chapter warning to jump straight to that chapter.</p>
+          <h3>Catch layout issues with click-to-jump</h3>
+          <p>Run built-in preflight checks before exporting to surface missing details or formatting warnings, with click-to-jump navigation straight to flagged sections.</p>
         </div>
-        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Repeated word &amp; placeholder scan</div><div class="ss">Flags “the the”, TODO, FIXME &amp; TK notes</div></div><span class="badge acc"><span class="d"></span>Click to jump</span></div><div class="mini"><div><div class="tt">Cover, image &amp; length checks</div><div class="ss">Small covers · low-res images · KDP &lt;24p minimum</div></div><span class="badge plain"><span class="d"></span>Preflight</span></div><div class="klabel"><span>chapter check</span><b>Duplicate chapter titles flagged</b></div></div>
+        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Preflight warning list</div><div class="ss">Click any flagged item to jump straight to it</div></div><span class="badge acc"><span class="d"></span>Click to jump</span></div><div class="mini"><div><div class="tt">Check before upload</div><div class="ss">Inspect final print PDF in KDP previewer</div></div><span class="badge plain"><span class="d"></span>Preflight</span></div></div>
       </div>
     </div>
   </section>
@@ -327,38 +328,27 @@
         <span class="tag">Stay on your PC</span>
       </div>
       <div class="datacols">
-        <p class="dnote reveal"><strong>Tynkr Inkpress sends us nothing.</strong> There is no account, no telemetry and no analytics — your manuscripts, book settings and exports stay on your PC, and Inkpress never modifies your manuscript file.<br><br>Preferences, your recent-books list, the sample book and default exports live in <code>Documents\Tynkr Inkpress</code>. Each book’s settings are saved in a <code>.inkpress.json</code> file next to its manuscript when you save. These are ordinary files protected by your Windows account; Inkpress does not encrypt them, and uninstalling Inkpress does not remove them.<br><br>The app’s own code makes no network connections, with one exception: when you make a print PDF, any image your manuscript links to on the web is downloaded from the site that hosts it so it appears in the PDF (that site can see your IP address). The live preview never loads web images, and the EPUB leaves them out — use images stored on your PC to avoid this. The app window uses Microsoft Edge WebView2 (which follows your Windows diagnostic-data settings and includes Microsoft Defender SmartScreen), and print PDF export runs Microsoft Edge or Google Chrome in the background under their own privacy terms. See the <a href="/privacy/">Privacy Policy</a> for the full details.</p>
-        <div class="ftree reveal"><b>Documents\Tynkr Inkpress\</b>
-├─ preferences.json          <i>· app settings &amp; recent books</i>
-├─ Sample\
-│  └─ sample-manuscript.md   <i>· built-in sample story</i>
-└─ Exports\                  <i>· default output folder</i>
-   ├─ epub\
-   │  └─ &lt;slug&gt;.epub
-   ├─ print\
-   │  ├─ &lt;slug&gt;-interior.html
-   │  └─ &lt;slug&gt;-interior.pdf
-   ├─ site\
-   │  └─ &lt;slug&gt;.html         <i>· author-site web page</i>
-   └─ orders\
-      └─ &lt;slug&gt;-&lt;edition&gt;.zip <i>· delivery ZIP</i>
+        <p class="dnote reveal"><strong>Tynkr Inkpress sends Built by Josh Studio LLC nothing.</strong> No account, no telemetry, no analytics, and no crash reports — your manuscripts and exports stay on your PC, and Inkpress never modifies your original manuscript file.<br><br>App storage lives in <code>Documents\Tynkr Inkpress</code> alongside a per-book <code>.inkpress.json</code> sidecar next to each manuscript (note: Windows may auto-sync Documents to OneDrive). Inkpress has no encryption or password lock; files are protected by your Windows account. You retain <strong>100% user ownership</strong> of your exported books (bundled SIL OFL fonts cannot be sold standalone).<br><br>Its own code makes no network calls except fetching remote web-linked images during print PDF export (use local images to avoid this); the window uses Microsoft Edge WebView2 (with SmartScreen), and print PDF export runs local Edge or Chrome under their own privacy terms. See the <a href="/privacy/">Privacy Policy</a>.</p>
+        <div class="ftree reveal"><b>Documents\Tynkr Inkpress\</b>     <i>· app storage (OneDrive may sync Documents)</i>
+├─ Built-in sample story
+└─ Default export outputs (EPUB 3, Print HTML/PDF, Web Reader, ZIP)
 
-<b>Your manuscript folder\</b>      <i>· wherever you keep your draft</i>
-├─ &lt;book&gt;.docx               <i>· original file, never modified</i>
-└─ &lt;book&gt;.inkpress.json      <i>· saved book settings</i></div>
+<b>Your manuscript folder\</b>       <i>· wherever you keep your draft</i>
+├─ &lt;manuscript&gt; (docx/doc/odt/pdf/md/txt)  <i>· never modified</i>
+└─ &lt;book&gt;.inkpress.json                      <i>· saved layout settings</i></div>
       </div>
       <div class="spec-wrap reveal">
         <table class="spec-table spec-table--kv">
           <caption>Tynkr Inkpress — At a glance</caption>
           <tbody>
-            <tr><th scope="row">Platform &amp; display</th><td>Windows 10 version 2004 (build 19041) or later (x64); minimum 1100 × 720 display; English-language interface</td></tr>
-            <tr><th scope="row">Focus</th><td>Book Formatting — Clean, Styled, and 3 framed editions (Ashveil, Systemfall, Sootline), 6 font pairings, live print &amp; ebook previews, KDP preflight checks</td></tr>
-            <tr><th scope="row">Imports &amp; exports</th><td>Opens <code>.docx</code>, <code>.doc</code>, <code>.odt</code>, <code>.pdf</code>, <code>.md</code>, and <code>.txt</code> (never modifies originals); exports EPUB 3, KDP paperback print PDF &amp; HTML, author-site web page, and delivery ZIP</td></tr>
-            <tr><th scope="row">On-disk storage</th><td>Preferences, sample book, and default exports in <code>Documents\Tynkr Inkpress</code>; per-book layout settings in a <code>.inkpress.json</code> sidecar next to each manuscript</td></tr>
-            <tr><th scope="row">Network &amp; runtime</th><td>No accounts, telemetry, or analytics sent to us; downloads remote web-linked images during print PDF export only (use local images to avoid); uses Microsoft Edge WebView2 (with SmartScreen) and Edge or Chrome for print PDF export</td></tr>
-            <tr><th scope="row">Encryption</th><td>Not encrypted — ordinary files protected by your Windows account (uninstalling leaves files intact)</td></tr>
-            <tr><th scope="row">Purchase model</th><td>Pay-once model (one-time purchase with all editions, font pairings, borders, and export formats included); bug fixes are always free; major version upgrades are a separate purchase; no subscription or in-app upgrades</td></tr>
-            <tr><th scope="row">Distribution &amp; status</th><td>In development — coming soon exclusively through the Microsoft Store</td></tr>
+            <tr><th scope="row">Platform &amp; language</th><td>Windows 10/11 64-bit (x64), Windows 10 v2004 (build 19041) or later; English-language UI only</td></tr>
+            <tr><th scope="row">Looks &amp; typography</th><td>5 Book Looks (Clean, Styled, Ashveil, Systemfall, Sootline with SVG ornamental frames &amp; no AI/stock art), 6 custom SIL OFL font pairings + Edition default, drop caps, borders, 8 accent presets</td></tr>
+            <tr><th scope="row">Inputs &amp; outputs</th><td>Opens <code>.docx</code>, <code>.doc</code>, <code>.odt</code>, <code>.pdf</code>, <code>.md</code>, <code>.txt</code> (auto-reloads, never edits originals); exports EPUB 3, KDP Print PDF &amp; Interior HTML (Paged.js via Edge/Chrome), Web Reader page, Delivery/Buyer ZIP</td></tr>
+            <tr><th scope="row">Print &amp; workflow</th><td>5 KDP trim sizes (6×9, 5.5×8.5, 5.25×8, 5×8, 6.14×9.21 in), White/Cream paper, Large Print (16pt), live page/spine/gutter estimates, 9 Front &amp; Back Matter sections, click-to-jump preflight checks, Ctrl+K, F5</td></tr>
+            <tr><th scope="row">Ownership &amp; storage</th><td><code>Documents\Tynkr Inkpress</code> + per-book <code>.inkpress.json</code> (Windows may auto-sync Documents to OneDrive); 100% user ownership (embedded SIL OFL fonts cannot be sold standalone)</td></tr>
+            <tr><th scope="row">Network, runtime &amp; security</th><td>No accounts/telemetry/analytics/crash reports sent to us; remote web-image fetch on print PDF export only; uses WebView2 (with SmartScreen) + Edge/Chrome; no encryption or password lock</td></tr>
+            <tr><th scope="row">Limitations</th><td>Does not write/edit/proofread prose, does not build wraparound covers, does not export DOCX/MOBI/KPF, and does not guarantee KDP acceptance</td></tr>
+            <tr><th scope="row">Purchase model</th><td>One-time purchase via the Microsoft Store — single complete tier with no subscriptions, no accounts, no sign-in, no ads, no in-app purchases, and no free trials; updates arrive through the Store</td></tr>
           </tbody>
         </table>
       </div>
@@ -374,17 +364,17 @@
         <span class="tag">FAQ</span>
       </div>
       <div class="faq">
-        <details class="reveal"><summary>Which manuscript formats can Inkpress open, and does it change my file?</summary><p>Inkpress opens Word (.docx or .doc), Google Docs (.odt or .docx download), PDF, Markdown and plain-text files. Your original manuscript is never modified — when you save changes in your usual editor, Inkpress reloads the manuscript automatically, and saves each book's layout settings in a .inkpress.json sidecar file next to it.</p></details>
+        <details class="reveal"><summary>Which manuscript formats can Inkpress open, and does it modify my file?</summary><p>Inkpress opens .docx, .doc, .odt, .pdf, .md, and .txt files. Your original manuscript is never modified — when you save changes in your editor, Inkpress auto-reloads it and saves each book's layout settings in a .inkpress.json file next to the manuscript.</p></details>
 
-        <details class="reveal"><summary>How does Inkpress handle privacy, internet access and SmartScreen?</summary><p>Inkpress has no account, no telemetry and no analytics, and it sends nothing to us. The app's own code makes no network connections, with one exception: when you make a print PDF, any image your manuscript links to on the web is downloaded from the site that hosts it so it appears in the PDF (that site can see your IP address). The live preview loads nothing from the internet, and the EPUB leaves web images out — use images stored on your PC to avoid any connection. The window uses the Microsoft Edge WebView2 Runtime, which sends diagnostic data to Microsoft under your Windows diagnostic-data settings and includes Microsoft Defender SmartScreen, and print PDF export runs Microsoft Edge or Google Chrome in the background under their own privacy terms.</p></details>
+        <details class="reveal"><summary>How does Inkpress handle privacy, internet access, and SmartScreen?</summary><p>Inkpress has no account, no telemetry, no analytics, and sends no crash reports to Built by Josh Studio LLC. The app's own code makes no network connections, with one exception: when exporting a print PDF, any remote image linked from the web in your manuscript is fetched so it appears in the PDF (use local images on your PC to avoid any connection). Live preview loads nothing from the web. The window uses Microsoft Edge WebView2 (which follows your Windows diagnostic-data settings and includes Microsoft Defender SmartScreen), and print PDF export runs local Microsoft Edge or Google Chrome under their own privacy terms.</p></details>
 
-        <details class="reveal"><summary>Where are my files stored, and are they encrypted?</summary><p>Preferences, your recent-books list, the sample book and default exports stay in Documents\Tynkr Inkpress, and each book's settings live in a .inkpress.json file next to its manuscript. These are ordinary files protected by your Windows account — Inkpress does not encrypt them, and uninstalling Inkpress does not remove them.</p></details>
+        <details class="reveal"><summary>Where are my files stored, are they encrypted, and who owns the exports?</summary><p>App storage lives in Documents\Tynkr Inkpress alongside a per-book .inkpress.json file next to each manuscript (note: Windows may auto-sync Documents to OneDrive). Inkpress has no encryption or password lock; these are ordinary files protected by your Windows account, and uninstalling Inkpress leaves them in place. You keep 100% ownership of your exported books (bundled SIL OFL fonts cannot be sold standalone).</p></details>
 
-        <details class="reveal"><summary>What are the Windows requirements?</summary><p>Windows 10 version 2004 (build 19041) or later on 64-bit (x64) Windows, with a display that fits a 1100 × 720 window (English-language interface). The UI uses Microsoft Edge WebView2 (preinstalled on Windows 11 and most Windows 10 PCs), and print PDF export uses Microsoft Edge (included with Windows) or Google Chrome. Other export formats need no browser.</p></details>
+        <details class="reveal"><summary>What are the Windows requirements?</summary><p>Windows 10/11 64-bit (x64) desktop (Windows 10 version 2004, build 19041 or later), English-language UI only. The window uses Microsoft Edge WebView2, and print PDF export uses local Microsoft Edge or Google Chrome with Paged.js. Other export formats need no browser.</p></details>
 
-        <details class="reveal"><summary>Does Inkpress write, edit, or build full paperback cover wraps?</summary><p>No. Inkpress lays out your book — it does not write, edit or proofread your prose, and it does not create full wraparound paperback covers. It can generate a typographic ebook cover from your title and author (or use your own JPG, PNG or SVG cover), and gives you estimated page count, spine width and inside gutter while you format. Always check the final print PDF in KDP's own previewer before publishing.</p></details>
+        <details class="reveal"><summary>What does Inkpress NOT do?</summary><p>Inkpress lays out your book — it does not write, edit, or proofread your text, it does not create full wraparound paperback covers, it does not export DOCX, MOBI, or KPF files, and it makes no guarantee of KDP acceptance. It generates a typographic ebook cover (or uses your JPG, PNG, or SVG cover) and estimates page count, spine width, and gutter; always inspect the final print PDF in KDP's own previewer before publishing.</p></details>
 
-        <details class="reveal"><summary>Is there a subscription or in-app upgrade?</summary><p>No. Tynkr Inkpress is coming soon to the Microsoft Store as a one-time purchase with every edition, font pairing, border option and export format included. Bug fixes are always free; major version upgrades are a separate purchase. There are no in-app purchases, no license keys to enter and no recurring billing; updates arrive through the Microsoft Store.</p></details>
+        <details class="reveal"><summary>Is there a subscription or in-app purchase?</summary><p>No. Tynkr Inkpress is coming soon to the Microsoft Store as a one-time purchase — a single complete tier with all 5 book looks, font pairings, border options, accent presets, and export formats included. There are no subscriptions, no accounts, no sign-in, no ads, no in-app purchases, and no free trials; updates arrive through the Microsoft Store.</p></details>
       </div>
     </div>
   </section>
@@ -450,7 +440,7 @@
             <img data-appfb="forge" src="/assets/tynkr-forge-300.png" alt="Tynkr Forge icon" width="300" height="300">
             <div><span class="name">Tynkr Forge</span><span class="os">Small Business OS</span></div>
           </div>
-          <p class="desc">Inventory, POs, CRM, proposals, PDF invoices, projects, contracts, and expenses — no monthly fee.</p>
+          <p class="desc">Single-user Small Business OS (USD only) — CRM, pipeline, proposals, projects, inventory, POs, invoices, planning, reports &amp; document vault.</p>
         </a>
       </div>
     </div>
@@ -460,8 +450,8 @@
 
   <div class="wrap">
     <footer class="foot">
-      <span class="fb"><img data-appfb="tools" src="/assets/tynkr-tools-512.png" alt="" width="512" height="512">TYNKR TOOLS &amp; CO · BUILT BY JOSH STUDIO</span>
-      <span>YOUR DATA · YOUR MACHINE · YOUR BUSINESS</span><span><a href="/privacy/">PRIVACY</a> · <a href="/terms/">TERMS</a></span><span style="flex-basis:100%;opacity:.8;">Amazon, Kindle and KDP are trademarks of Amazon.com, Inc. or its affiliates. Tynkr Inkpress is not affiliated with or endorsed by Amazon.</span>
+      <span class="fb"><img data-appfb="tools" src="/assets/tynkr-tools-512.png" alt="" width="512" height="512">Built by Josh Studio LLC, which publishes its products under the Tynkr Tools &amp; Co brand</span>
+      <span>YOUR DATA · YOUR MACHINE · YOUR BUSINESS</span><span><a href="/privacy/">PRIVACY</a> · <a href="/terms/">TERMS</a></span><span style="flex-basis:100%;opacity:.8;">Amazon, Kindle and KDP are trademarks of Amazon.com, Inc. or its affiliates. Tynkr Inkpress is not affiliated with or endorsed by Amazon. 100% user ownership of your exported books (bundled SIL OFL fonts cannot be sold standalone). Inkpress makes no guarantee of KDP acceptance — always inspect in KDP’s previewer.</span>
     </footer>
     <nav aria-label="More from Built by Josh Studio" class="studio-links">
       <span>More from the studio:</span>
@@ -507,7 +497,7 @@
 
   btns.forEach(b => b.addEventListener('click', (e) => setTheme(b.dataset.themeBtn, e)));
 
-  // restore the visitor's own choice; the site opens light (an old saved "mist" opens light too)
+  // restore the visitor's own choice; anything other than "dark" opens Light
   try {
     if (localStorage.getItem('tynkr-site-theme') === 'dark') applyTheme('dark', false);
   } catch (e) {}

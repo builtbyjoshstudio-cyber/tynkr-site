@@ -15,11 +15,11 @@
 </script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tynkr Vault — Local-First Second Brain OS for Windows</title>
-<meta name="description" content="Notes in plain Markdown files you own, with tasks, weekly reviews, and typo-tolerant search. Local-first Windows app — no cloud or subscription.">
+<meta name="description" content="Plain Markdown notes, recurring tasks, note version history, weekly review, and local full-text search on Windows 10/11 (64-bit) — one-time purchase, no accounts or subscriptions.">
 <meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="canonical" href="https://tynkr.builtbyjoshstudio.com/vault/">
 <meta property="og:title" content="Tynkr Vault — Local-First Second Brain OS for Windows">
-<meta property="og:description" content="Notes in plain Markdown files you own, with tasks, weekly reviews, and typo-tolerant search. Local-first Windows app — no cloud or subscription.">
+<meta property="og:description" content="Plain Markdown notes, recurring tasks, note version history, weekly review, and local full-text search on Windows 10/11 (64-bit) — one-time purchase, no accounts or subscriptions.">
 <meta property="og:image" content="https://tynkr.builtbyjoshstudio.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -27,7 +27,7 @@
 <meta property="og:site_name" content="Tynkr Tools & Co">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Tynkr Vault — Local-First Second Brain OS for Windows">
-<meta name="twitter:description" content="Notes in plain Markdown files you own, with tasks, weekly reviews, and typo-tolerant search. Local-first Windows app — no cloud or subscription.">
+<meta name="twitter:description" content="Plain Markdown notes, recurring tasks, note version history, weekly review, and local full-text search on Windows 10/11 (64-bit) — one-time purchase, no accounts or subscriptions.">
 <meta name="twitter:image" content="https://tynkr.builtbyjoshstudio.com/assets/og-card.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -62,7 +62,7 @@
       "@id": "https://tynkr.builtbyjoshstudio.com/#website",
       "name": "Tynkr Tools & Co",
       "url": "https://tynkr.builtbyjoshstudio.com/",
-      "description": "Five local-first desktop apps for Windows — Ledger, Vault, Hearth, Forge, and Inkpress. Ordinary files on your PC; no cloud, accounts, or fees.",
+      "description": "Five local-first Windows 10/11 (64-bit) desktop apps — Ledger, Vault, Hearth, Forge, and Inkpress. Ordinary files on your PC; one-time Microsoft Store purchase with no subscriptions or accounts.",
       "inLanguage": "en-US",
       "publisher": {
         "@id": "https://builtbyjoshstudio.com/#organization"
@@ -91,7 +91,7 @@
       "@id": "https://tynkr.builtbyjoshstudio.com/vault/#webpage",
       "url": "https://tynkr.builtbyjoshstudio.com/vault/",
       "name": "Tynkr Vault — Local-First Second Brain OS for Windows",
-      "description": "Notes in plain Markdown files you own, with tasks, weekly reviews, and typo-tolerant search. Local-first Windows app — no cloud or subscription.",
+      "description": "Plain Markdown notes, recurring tasks, note version history, weekly review, and local full-text search on Windows 10/11 (64-bit) — one-time purchase, no accounts or subscriptions.",
       "inLanguage": "en-US",
       "isPartOf": {
         "@id": "https://tynkr.builtbyjoshstudio.com/#website"
@@ -108,9 +108,9 @@
       "@type": "SoftwareApplication",
       "@id": "https://tynkr.builtbyjoshstudio.com/vault/#app",
       "name": "Tynkr Vault",
-      "operatingSystem": "Windows",
+      "operatingSystem": "Windows 10/11 (64-bit)",
       "applicationCategory": "BusinessApplication",
-      "description": "Notes in plain Markdown files you own, with tasks, weekly reviews, and typo-tolerant search. Local-first Windows app — no cloud or subscription.",
+      "description": "Plain Markdown notes, recurring tasks, note version history, weekly review, and local full-text search on Windows 10/11 (64-bit) — one-time purchase, no accounts or subscriptions.",
       "url": "https://tynkr.builtbyjoshstudio.com/vault/",
       "image": "https://tynkr.builtbyjoshstudio.com/assets/tynkr-vault-300.png",
       "screenshot": [
@@ -120,11 +120,11 @@
         "https://tynkr.builtbyjoshstudio.com/assets/screens/vault-08-all-notes-library-dark.png"
       ],
       "featureList": [
-        "Plain Markdown (.md) notes stored in your own folder",
-        "Built-in tasks, daily notes, templates, and tags",
-        "Typo-tolerant title search and full-text search",
-        "Backlinks from [[wiki links]] and weekly reviews",
-        "Quick capture shortcut (Ctrl+Shift+Space) and optional password encryption"
+        "Local vault folder in plain Markdown, app-lock-only, or AES-256-GCM encrypted mode",
+        "Home, Inbox, Calendar, Weekly Review, All Notes, Favorites, Recent, Vault Health, Archive, and Trash views",
+        "Tasks with Today, Upcoming, Overdue, Completed, and recurring task support",
+        "Local full-text search (SQLite FTS5 unencrypted / in-memory encrypted) and note version history with restore",
+        "Import MD, TXT, and CSV tasks; export MD, TXT, PDF, CSV tasks, and JSON; full vault ZIP backup and restore with auto pre-restore snapshot"
       ],
       "publisher": {
         "@id": "https://builtbyjoshstudio.com/#organization"
@@ -138,26 +138,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Are my notes stored in a database?",
+          "name": "How does Vault store my notes, and does it use a database?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Your notes are plain Markdown files in a folder you choose. Vault keeps a local search index for speed, but the files themselves are the source of truth — readable by any editor. If you turn on encryption, the files are encrypted on disk and Vault unlocks them with your password."
+            "text": "You can run your local vault folder in plain Markdown, app-lock-only, or zero-knowledge AES-256-GCM encrypted mode (with your password and a one-time 64-character recovery key). Windows may auto-sync the Documents folder to OneDrive unless you pick another folder. If you turn on AES-256-GCM encryption and lose both your password and recovery key, no one — including Built by Josh Studio LLC — can recover your encrypted data."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I use Vault with an existing folder of Markdown files?",
+          "name": "What formats can Vault import, export, and back up?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes — import them. Choose the .md files you want and Vault copies each one into your vault as a note, titled with its file name. Your original files aren’t moved or changed."
+            "text": "Vault imports Markdown (.md), plain text (.txt), and CSV task files, and exports to Markdown (.md), plain text (.txt), PDF, CSV tasks, and JSON. You can also create and restore a full-vault ZIP backup anytime — with an automatic pre-restore snapshot before overwriting your vault."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I sync notes between machines?",
+          "name": "How can I move or sync notes between machines?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "However you like — the vault is just a folder, so any file sync you already trust works. Vault itself never syncs anything and never sends your notes anywhere."
+            "text": "Vault itself never syncs anything and makes no network calls of its own. Your vault lives in a folder you choose on your Windows PC, so bring-your-own file sync or full-vault ZIP backup & restore works however you prefer."
           }
         },
         {
@@ -165,15 +165,15 @@
           "name": "Is there a subscription?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Vault is a one-time purchase when it launches. Bug fixes are always free; major version upgrades are a separate purchase. No account, no recurring billing."
+            "text": "No. Vault is a one-time Microsoft Store purchase — a single complete tier with every view and feature unlocked, no accounts, no sign-in, no ads, no in-app purchases, and no free trials. Updates arrive through the Microsoft Store."
           }
         },
         {
           "@type": "Question",
-          "name": "Does it work offline?",
+          "name": "How does Vault handle internet access?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The app needs no internet connection and makes no network calls of its own. Updates arrive through the Microsoft Store when you're online."
+            "text": "Vault makes no network calls of its own and sends no telemetry, analytics, or crash reports to Built by Josh Studio LLC. Updates arrive through the Microsoft Store when you are online."
           }
         }
       ],
@@ -212,7 +212,7 @@
           <h1>Tynkr<br>Vault</h1>
         </div>
       </div>
-      <p class="hero-sub">Escape cloud-locked note apps and sluggish web wrappers. Plain Markdown notes, linked tasks, typo-tolerant search, and weekly reviews — living in an ordinary folder you own on your PC.</p>
+      <p class="hero-sub">Escape cloud-locked note apps and sluggish web wrappers. Plain Markdown notes, recurring tasks, note version history, weekly review, and local full-text search — in an ordinary folder you control on your Windows 10/11 PC.</p>
       <div class="hero-cta">
         <a class="btn primary" href="#beta">Get notified <span class="arr">→</span></a>
         <a class="btn ghost" href="/">See all five apps</a>
@@ -224,22 +224,23 @@
           <div class="tbar"><img data-appfb="vault" src="/assets/tynkr-vault-300.png" alt="" width="300" height="300">Vault</div>
           <div class="body"><div class="bigcols">
       <div class="col">
-        <div class="mini"><div><div class="tt">Kitchen remodel ideas</div><div class="ss">Home · edited 2m ago</div></div><span class="amt">2.6 KB</span></div>
-        <div class="mini"><div><div class="tt">Project Hearth launch notes</div><div class="ss">Projects · edited 1h ago</div></div><span class="amt">4.2 KB</span></div>
-        <div class="mini"><div><div class="tt">Reading list</div><div class="ss">Lists · edited yesterday</div></div><span class="amt">1.1 KB</span></div>
+        <div class="mini"><div><div class="tt">Kitchen remodel notes</div><div class="ss">All Notes · Markdown (.md)</div></div><span class="amt">2.6 KB</span></div>
+        <div class="mini"><div><div class="tt">Hearth planning notes</div><div class="ss">Favorites · version history</div></div><span class="amt">4.2 KB</span></div>
+        <div class="mini"><div><div class="tt">Reading list</div><div class="ss">Inbox · edited recently</div></div><span class="amt">1.1 KB</span></div>
         <div class="noteline a"></div><div class="noteline c"></div><div class="noteline b"></div>
-        <div class="tagrow"><span>#weekly-review</span><span>#ideas</span><span>#reading</span><span>#projects</span></div>
+        <div class="tagrow"><span>Home</span><span>Inbox</span><span>Weekly Review</span><span>Vault Health</span></div>
       </div>
       <div class="col">
-        <div class="klabel"><span>notes/</span><b>1,204 .md files</b></div>
-        <div class="klabel"><span>search</span><b>titles · full text</b></div>
-        <div class="mini"><div><div class="tt">“mort rate”</div><div class="ss">full text · 3 notes</div></div><span class="badge plain"><span class="d"></span>Search</span></div>
-        <div class="mini"><div><div class="tt">☐ Call the county office</div><div class="ss">tasks · due Mar 11</div></div><span class="badge plain"><span class="d"></span>Open</span></div>
-        <div class="mini"><div><div class="tt">☑ Send invoice INV-0043</div><div class="ss">tasks · done Mar 8</div></div><span class="badge pos"><span class="d"></span>Done</span></div>
+        <div class="klabel"><span>local vault</span><b>Plain MD / Lock / AES-256-GCM</b></div>
+        <div class="klabel"><span>search</span><b>Local full-text index (FTS5)</b></div>
+        <div class="mini"><div><div class="tt">“mortgage rate”</div><div class="ss">full-text search · matching notes</div></div><span class="badge plain"><span class="d"></span>Search</span></div>
+        <div class="mini"><div><div class="tt">☐ Review inspection tasks</div><div class="ss">Tasks · Today / Upcoming · recurring</div></div><span class="badge plain"><span class="d"></span>Upcoming</span></div>
+        <div class="mini"><div><div class="tt">☑ Export quarterly packet</div><div class="ss">Tasks · Completed</div></div><span class="badge pos"><span class="d"></span>Completed</span></div>
       </div>
     </div></div>
         </div>
       </div>
+      <p class="mock-note">Illustrative sample data shown in interface previews.</p>
     </div>
   </header>
 
@@ -269,59 +270,60 @@
         <h2>What it does.</h2>
         <span class="tag">Features</span>
       </div>
+      <p class="mock-note reveal">Feature preview cards use illustrative sample data.</p>
 
       <div class="featrow reveal">
         <div class="ftext">
-          <span class="eyebrow">Markdown notes</span>
-          <h3>Your notes are files. Full stop.</h3>
-          <p>Every note is a plain .md file in a folder you choose, so any Markdown editor can open and read it. Titles, tags and folders are kept in small JSON files alongside.</p>
+          <span class="eyebrow">Markdown notes · Views</span>
+          <h3>Plain Markdown in views that stay tidy</h3>
+          <p>Write notes stored inside a local vault folder (run in plain Markdown, app-lock-only, or AES-256-GCM encrypted mode) and navigate across Home, Inbox, Calendar, All Notes, Favorites, Recent, Archive, and Trash.</p>
         </div>
-        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">note-01JCZ8M4Q7RD3K2V9X5T6B1N0F.md</div><div class="ss">Project Hearth launch notes · 4.2 KB</div></div><span class="amt">.md</span></div><div class="mini"><div><div class="tt">note-01JD4R7W2N8X5Q1M3K9T6V0C2H.md</div><div class="ss">Reading list · 1.1 KB</div></div><span class="amt">.md</span></div><div class="noteline a"></div><div class="noteline b"></div></div>
+        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">All Notes &amp; Favorites</div><div class="ss">Local Markdown workspace</div></div><span class="amt">.md</span></div><div class="mini"><div><div class="tt">Inbox &amp; Calendar</div><div class="ss">Capture now · review later</div></div><span class="amt">.md</span></div><div class="noteline a"></div><div class="noteline b"></div></div>
       </div>
 
       <div class="featrow flip reveal">
         <div class="ftext">
-          <span class="eyebrow">Tasks</span>
-          <h3>Tasks that link to your notes</h3>
-          <p>Tasks with due dates, priorities, and done-states, gathered in one view. Link a task to the note it belongs to, and it shows up alongside that note.</p>
+          <span class="eyebrow">Tasks · Recurring</span>
+          <h3>Tasks organized by Today, Upcoming, Overdue, and Completed</h3>
+          <p>Manage tasks with due dates, priorities, and recurring schedules right beside your notes — segmented into Today, Upcoming, Overdue, and Completed views.</p>
         </div>
-        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">☐ Call the county office</div><div class="ss">due Mar 11 · Project Hearth launch notes</div></div><span class="badge plain"><span class="d"></span>Open</span></div><div class="mini"><div><div class="tt">☐ Draft Q2 proposal</div><div class="ss">due Mar 14 · Forge plan</div></div><span class="badge plain"><span class="d"></span>Open</span></div><div class="mini"><div><div class="tt">☑ Send invoice INV-0043</div><div class="ss">done Mar 8</div></div><span class="badge pos"><span class="d"></span>Done</span></div></div>
+        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">☐ Review quarterly notes</div><div class="ss">Today · recurring task</div></div><span class="badge plain"><span class="d"></span>Today</span></div><div class="mini"><div><div class="tt">☐ Prep tax packet</div><div class="ss">Upcoming · linked to note</div></div><span class="badge plain"><span class="d"></span>Upcoming</span></div><div class="mini"><div><div class="tt">☑ File receipt archive</div><div class="ss">Completed</div></div><span class="badge pos"><span class="d"></span>Completed</span></div></div>
       </div>
 
       <div class="featrow reveal">
         <div class="ftext">
-          <span class="eyebrow">Templates</span>
-          <h3>Start every note ahead of blank</h3>
-          <p>Start from one of ten built-in templates — meeting, project, daily note, weekly plan and more — or write your own. Vault fills in the date, time, week number, title, and folder for you.</p>
+          <span class="eyebrow">Full-text search</span>
+          <h3>Local search that stays on your PC</h3>
+          <p>Find notes fast with local full-text search — powered by SQLite FTS5 when unencrypted, or in-memory full-text search when your vault uses zero-knowledge AES-256-GCM encryption.</p>
         </div>
-        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Meeting</div><div class="ss">built-in template</div></div><span class="badge acc"><span class="d"></span>Template</span></div><div class="mini"><div><div class="tt">Weekly Plan</div><div class="ss">built-in template</div></div><span class="badge acc"><span class="d"></span>Template</span></div><div class="mini"><div><div class="tt">Client kickoff</div><div class="ss">your template · edited Mar 2</div></div><span class="badge acc"><span class="d"></span>Template</span></div></div>
+        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">“mortgage rate”</div><div class="ss">SQLite FTS5 (unencrypted) · matching notes</div></div><span class="badge plain"><span class="d"></span>Local</span></div><div class="mini"><div><div class="tt">Encrypted vault search</div><div class="ss">In-memory search while unlocked</div></div><span class="badge acc"><span class="d"></span>Private</span></div></div>
       </div>
 
       <div class="featrow flip reveal">
         <div class="ftext">
-          <span class="eyebrow">Tags</span>
-          <h3>Structure without folders-of-folders</h3>
-          <p>Tags cut across your folders. One note can sit in a project folder and carry #weekly-review and #reading at once — without copies.</p>
+          <span class="eyebrow">Version history · Vault Health</span>
+          <h3>Track changes and keep your vault clean</h3>
+          <p>Browse note version history and restore earlier revisions anytime, and use Vault Health to inspect the condition of your local workspace.</p>
         </div>
-        <div class="fdemo" aria-hidden="true"><div class="tagrow" style="margin:0"><span>#weekly-review</span><span>#ideas</span><span>#reading</span><span>#projects</span><span>#someday</span></div><div class="klabel"><span>#weekly-review</span><b>62 notes</b></div><div class="klabel"><span>#projects</span><b>87 notes</b></div></div>
+        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Note version history</div><div class="ss">Inspect &amp; restore earlier revisions</div></div><span class="badge acc"><span class="d"></span>History</span></div><div class="mini"><div><div class="tt">Vault Health</div><div class="ss">Workspace checkup · Archive &amp; Trash</div></div><span class="badge pos"><span class="d"></span>Healthy</span></div></div>
       </div>
 
       <div class="featrow reveal">
         <div class="ftext">
-          <span class="eyebrow">Search</span>
-          <h3>Find it by title or by text</h3>
-          <p>Search note titles and Vault forgives a typo or two. Search the full text and Vault matches the start of every word you type, so “mort rate” finds “mortgage rate lock” — with the matching line shown. The index stays on your PC.</p>
+          <span class="eyebrow">Weekly review</span>
+          <h3>A calm cadence across Inbox and tasks</h3>
+          <p>Use the Weekly Review view to work through your Inbox captures, open tasks, and notes without juggling separate apps.</p>
         </div>
-        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">“morgage”</div><div class="ss">title match · Mortgage rate lock</div></div><span class="badge plain"><span class="d"></span>Title</span></div><div class="mini"><div><div class="tt">“mort rate”</div><div class="ss">full text · …ask about a mortgage rate lock…</div></div><span class="badge plain"><span class="d"></span>Text</span></div><div class="klabel"><span>titles</span><b>fuzzy, typo-tolerant</b></div><div class="klabel"><span>full text</span><b>matches word starts</b></div></div>
+        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Inbox</div><div class="ss">Items to sort</div></div><span class="amt">4</span></div><div class="mini"><div><div class="tt">Overdue tasks</div><div class="ss">Needs attention</div></div><span class="amt">2</span></div><div class="mini"><div><div class="tt">Weekly Review</div><div class="ss">All in one view</div></div><span class="badge pos"><span class="d"></span>Ready</span></div></div>
       </div>
 
       <div class="featrow flip reveal">
         <div class="ftext">
-          <span class="eyebrow">Weekly reviews</span>
-          <h3>A ritual, not a resolution</h3>
-          <p>A guided weekly review walks your inbox, open tasks, and stale notes, one step at a time. Fifteen minutes, every Friday, compounding.</p>
+          <span class="eyebrow">Import · Export · ZIP backups</span>
+          <h3>Move files in, export cleanly, back up with confidence</h3>
+          <p>Import Markdown (<code>.md</code>), plain text (<code>.txt</code>), and CSV tasks; export to <code>MD</code>, <code>TXT</code>, <code>PDF</code>, <code>CSV</code> tasks, or <code>JSON</code>; and create or restore full-vault ZIP backups with an automatic pre-restore snapshot.</p>
         </div>
-        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Process inbox</div><div class="ss">unprocessed captures</div></div><span class="amt">4</span></div><div class="mini"><div><div class="tt">Overdue tasks</div><div class="ss">missed deadlines</div></div><span class="amt">2</span></div><div class="mini"><div><div class="tt">Stale notes</div><div class="ss">not reviewed in 30+ days</div></div><span class="amt">11</span></div><div class="klabel"><span>step</span><b>1 of 6</b></div></div>
+        <div class="fdemo" aria-hidden="true"><div class="mini"><div><div class="tt">Import</div><div class="ss">MD, TXT &amp; CSV tasks</div></div><span class="badge plain"><span class="d"></span>Import</span></div><div class="mini"><div><div class="tt">Export</div><div class="ss">MD, TXT, PDF, CSV tasks &amp; JSON</div></div><span class="badge plain"><span class="d"></span>Export</span></div><div class="mini"><div><div class="tt">Full-vault ZIP backup</div><div class="ss">Auto pre-restore snapshot included</div></div><span class="badge pos"><span class="d"></span>Safe</span></div></div>
       </div>
     </div>
   </section>
@@ -335,31 +337,26 @@
         <span class="tag">Open formats</span>
       </div>
       <div class="datacols">
-        <p class="dnote reveal">Vault keeps your notes as <strong>plain .md files in a folder you choose</strong>, not in a database. The format is standard Markdown, and the folder is yours to sync and back up. If you turn on encryption, the files are encrypted on disk.<br><br>No proprietary database. No export fee. No account standing between you and your own files. If Vault disappeared tomorrow, this folder still works.</p>
-        <div class="ftree reveal"><b>Documents/Tynkr Vault/</b> <i>· or any folder</i>
-├─ notes/
-│  └─ note-&lt;id&gt;.md      <i>· one file per note</i>
-├─ notes.json           <i>· titles, tags, folders</i>
-├─ tags.json
-├─ folders.json
-├─ tasks.json
-├─ inbox.json
-├─ templates/
-├─ versions/            <i>· earlier copies of notes</i>
-└─ attachments/</div>
+        <p class="dnote reveal">Your vault lives inside a <strong>local vault folder you choose</strong> — run it as plain Markdown files, with app-lock-only protection, or with zero-knowledge AES-256-GCM encryption (password + one-time 64-character recovery key).<br><br>Windows may auto-sync the <code>Documents</code> folder to OneDrive unless you pick another folder (bring-your-own file sync is supported). If you enable AES-256-GCM encryption and lose both your password and recovery key, no one — including Built by Josh Studio LLC — can recover your encrypted data.</p>
+        <div class="ftree reveal"><b>Your chosen Vault folder\</b>
+├─ Plain Markdown (.md), app-lock-only, or AES-256-GCM
+├─ Note version history &amp; local search index (FTS5)
+├─ Imports: MD, TXT, CSV tasks
+├─ Exports: MD, TXT, PDF, CSV tasks, JSON
+└─ Full vault ZIP backup &amp; restore (auto pre-restore snapshot)</div>
       </div>
       <div class="spec-wrap reveal">
         <table class="spec-table spec-table--kv">
           <caption>Tynkr Vault — At a glance</caption>
           <tbody>
-            <tr><th scope="row">Platform</th><td>Windows (desktop)</td></tr>
-            <tr><th scope="row">Focus</th><td>Second Brain OS — Markdown notes, tasks, templates, tags, backlinks from <code>[[wiki links]]</code>, daily notes, weekly reviews</td></tr>
-            <tr><th scope="row">Search &amp; capture</th><td>Typo-tolerant title search, word-start full-text search (local index), and <code>Ctrl+Shift+Space</code> quick capture</td></tr>
-            <tr><th scope="row">On-disk storage</th><td>Plain Markdown (<code>.md</code>) files in <code>notes/</code> plus small JSON metadata files, <code>templates/</code>, <code>versions/</code>, and <code>attachments/</code> in a folder you choose</td></tr>
-            <tr><th scope="row">Network activity</th><td>100% offline — makes no network calls of its own; no accounts, cloud, or telemetry</td></tr>
-            <tr><th scope="row">Encryption</th><td>Optional password encryption on disk (Vault unlocks files locally with your password)</td></tr>
-            <tr><th scope="row">Purchase model</th><td>Pay-once model (one-time purchase); free bug fixes; major version upgrades separate; no subscription</td></tr>
-            <tr><th scope="row">Distribution &amp; status</th><td>In development — coming soon exclusively through the Microsoft Store</td></tr>
+            <tr><th scope="row">Platform</th><td>Windows 10/11 64-bit (x64) desktop</td></tr>
+            <tr><th scope="row">Views</th><td>Home, Inbox, Calendar, Weekly Review, All Notes, Favorites, Recent, Tasks (Today, Upcoming, Overdue, Completed; recurring), Vault Health, Archive, Trash</td></tr>
+            <tr><th scope="row">Search &amp; history</th><td>Full-text search (SQLite FTS5 unencrypted / in-memory encrypted); note version history &amp; restore</td></tr>
+            <tr><th scope="row">Import, export &amp; backups</th><td>Import MD, TXT, CSV tasks; export MD, TXT, PDF, CSV tasks, JSON; full vault ZIP backup &amp; restore with auto pre-restore snapshot</td></tr>
+            <tr><th scope="row">On-disk storage &amp; OneDrive</th><td>Local vault folder (Windows may auto-sync Documents to OneDrive unless you pick another folder; BYOC supported)</td></tr>
+            <tr><th scope="row">Network &amp; telemetry</th><td>Makes no network calls of its own; no accounts, telemetry, analytics, or crash reports sent to Built by Josh Studio LLC</td></tr>
+            <tr><th scope="row">Security &amp; encryption</th><td>Plain Markdown, app-lock-only, or zero-knowledge AES-256-GCM encryption (password + 64-char recovery key; unrecoverable if both are lost)</td></tr>
+            <tr><th scope="row">Scope &amp; purchase model</th><td>Personal/household use — not a compliance system of record · One-time Microsoft Store purchase, single complete tier (no subscriptions, accounts, sign-in, ads, IAP, or free trials)</td></tr>
           </tbody>
         </table>
       </div>
@@ -375,15 +372,15 @@
         <span class="tag">FAQ</span>
       </div>
       <div class="faq">
-        <details class="reveal"><summary>Are my notes stored in a database?</summary><p>No. Your notes are plain Markdown files in a folder you choose. Vault keeps a local search index for speed, but the files themselves are the source of truth — readable by any editor. If you turn on encryption, the files are encrypted on disk and Vault unlocks them with your password.</p></details>
+        <details class="reveal"><summary>How does Vault store my notes, and does it use a database?</summary><p>You can run your local vault folder in plain Markdown, app-lock-only, or zero-knowledge AES-256-GCM encrypted mode (with your password and a one-time 64-character recovery key). Windows may auto-sync the Documents folder to OneDrive unless you pick another folder. If you turn on AES-256-GCM encryption and lose both your password and recovery key, no one — including Built by Josh Studio LLC — can recover your encrypted data.</p></details>
 
-        <details class="reveal"><summary>Can I use Vault with an existing folder of Markdown files?</summary><p>Yes — import them. Choose the .md files you want and Vault copies each one into your vault as a note, titled with its file name. Your original files aren’t moved or changed.</p></details>
+        <details class="reveal"><summary>What formats can Vault import, export, and back up?</summary><p>Vault imports Markdown (.md), plain text (.txt), and CSV task files, and exports to Markdown (.md), plain text (.txt), PDF, CSV tasks, and JSON. You can also create and restore a full-vault ZIP backup anytime — with an automatic pre-restore snapshot before overwriting your vault.</p></details>
 
-        <details class="reveal"><summary>How do I sync notes between machines?</summary><p>However you like — the vault is just a folder, so any file sync you already trust works. Vault itself never syncs anything and never sends your notes anywhere.</p></details>
+        <details class="reveal"><summary>How can I move or sync notes between machines?</summary><p>Vault itself never syncs anything and makes no network calls of its own. Your vault lives in a folder you choose on your Windows PC, so bring-your-own file sync or full-vault ZIP backup &amp; restore works however you prefer.</p></details>
 
-        <details class="reveal"><summary>Is there a subscription?</summary><p>No. Vault is a one-time purchase when it launches. Bug fixes are always free; major version upgrades are a separate purchase. No account, no recurring billing.</p></details>
+        <details class="reveal"><summary>Is there a subscription?</summary><p>No. Vault is a one-time Microsoft Store purchase — a single complete tier with every view and feature unlocked, no accounts, no sign-in, no ads, no in-app purchases, and no free trials. Updates arrive through the Microsoft Store.</p></details>
 
-        <details class="reveal"><summary>Does it work offline?</summary><p>Yes. The app needs no internet connection and makes no network calls of its own. Updates arrive through the Microsoft Store when you're online.</p></details>
+        <details class="reveal"><summary>How does Vault handle internet access?</summary><p>Vault makes no network calls of its own and sends no telemetry, analytics, or crash reports to Built by Josh Studio LLC. Updates arrive through the Microsoft Store when you are online.</p></details>
       </div>
     </div>
   </section>
@@ -442,7 +439,7 @@
             <img data-appfb="forge" src="/assets/tynkr-forge-300.png" alt="Tynkr Forge icon" width="300" height="300">
             <div><span class="name">Tynkr Forge</span><span class="os">Small Business OS</span></div>
           </div>
-          <p class="desc">Inventory, POs, CRM, proposals, PDF invoices, projects, contracts, and expenses — no monthly fee.</p>
+          <p class="desc">Single-user Small Business OS (USD only) — CRM, pipeline, proposals, projects, inventory, POs, invoices, planning, reports &amp; document vault.</p>
         </a>
 
         <a class="app-card more-card reveal" style="--ac:var(--c-inkpress)" href="/inkpress/">
@@ -450,7 +447,7 @@
             <img data-appfb="inkpress" src="/assets/tynkr-inkpress-300.png" alt="Tynkr Inkpress icon" width="300" height="300">
             <div><span class="name">Tynkr Inkpress</span><span class="os">Book Formatting</span></div>
           </div>
-          <p class="desc">EPUB 3 ebooks, KDP print PDFs and author-site pages from your manuscript.</p>
+          <p class="desc">EPUB 3 ebooks, KDP print PDFs and author-site web reader pages from your manuscript.</p>
         </a>
       </div>
     </div>
@@ -460,8 +457,8 @@
 
   <div class="wrap">
     <footer class="foot">
-      <span class="fb"><img data-appfb="tools" src="/assets/tynkr-tools-512.png" alt="" width="512" height="512">TYNKR TOOLS &amp; CO · BUILT BY JOSH STUDIO</span>
-      <span>YOUR DATA · YOUR MACHINE · YOUR BUSINESS</span><span><a href="/privacy/">PRIVACY</a> · <a href="/terms/">TERMS</a></span>
+      <span class="fb"><img data-appfb="tools" src="/assets/tynkr-tools-512.png" alt="" width="512" height="512">Built by Josh Studio LLC, which publishes its products under the Tynkr Tools &amp; Co brand</span>
+      <span>YOUR DATA · YOUR MACHINE · YOUR BUSINESS</span><span><a href="/privacy/">PRIVACY</a> · <a href="/terms/">TERMS</a></span><span style="flex-basis:100%;opacity:.8;">Personal/household use — not a compliance system of record.</span>
     </footer>
     <nav aria-label="More from Built by Josh Studio" class="studio-links">
       <span>More from the studio:</span>
@@ -507,7 +504,7 @@
 
   btns.forEach(b => b.addEventListener('click', (e) => setTheme(b.dataset.themeBtn, e)));
 
-  // restore the visitor's own choice; the site opens light (an old saved "mist" opens light too)
+  // restore the visitor's own choice; anything other than "dark" opens Light
   try {
     if (localStorage.getItem('tynkr-site-theme') === 'dark') applyTheme('dark', false);
   } catch (e) {}

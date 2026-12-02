@@ -1,56 +1,56 @@
 # Tynkr Tools & Co — Desktop App Suite
 
-> Five local-first desktop apps for Windows — Ledger, Vault, Hearth, Forge, and Inkpress. Ordinary files on your PC; no cloud, accounts, or fees.
+> Five local-first Windows 10/11 (64-bit) desktop apps — Ledger, Vault, Hearth, Forge, and Inkpress. Ordinary files on your PC; one-time Microsoft Store purchase with no subscriptions or accounts.
 
-Tynkr is the desktop software line from Built by Josh Studio LLC, under its Tynkr Tools & Co brand. Each app stores your work in ordinary files on your own machine — open them, move them, or back them up yourself. None of the apps send us your data, and there are no accounts, telemetry, or analytics. The suite is in development and coming soon to the Microsoft Store; visitors can request launch notifications on Substack.
+Built by Josh Studio LLC, which publishes its products under the Tynkr Tools & Co brand, builds this Windows desktop software line. Each app stores your work in ordinary files on your PC — open them, move them, or back them up yourself. None of the apps send telemetry, analytics, or crash reports to Built by Josh Studio LLC, and there are no accounts or sign-in. First launch presents each app's "Before You Start" License Agreement (effective November 30, 2026). The suite is coming soon exclusively through the Microsoft Store; visitors can request launch notifications on Substack.
 
 ## About & Authority
 
-- **Publisher:** Built by Josh Studio LLC (Kansas Business ID 10076138, Kansas), publishing desktop applications under the **Tynkr Tools & Co** brand.
+- **Publisher:** Built by Josh Studio LLC (Kansas Business ID 10076138, Kansas), which publishes its products under the **Tynkr Tools & Co** brand.
 - **Canonical Site:** https://tynkr.builtbyjoshstudio.com/
 - **Parent Catalog:** https://builtbyjoshstudio.com/ ([llms.txt](https://builtbyjoshstudio.com/llms.txt))
 - **Support Email:** support@builtbyjoshstudio.com
-- **Pay-Once Model:** Every app is a one-time purchase through the Microsoft Store when it launches. Bug fixes are always free; major version upgrades are a separate purchase. There are no subscriptions, no accounts, and no recurring billing.
+- **Pay-Once Model:** Every app is a one-time purchase through the Microsoft Store when it launches, delivered as a single complete tier with every feature unlocked — no subscriptions, no accounts, no sign-in, no ads, no in-app purchases, and no free trials. Updates arrive through the Microsoft Store.
 - **Architecture & Network Distinction:**
-  - **Tynkr Ledger, Vault, Hearth, and Forge:** 100% offline Windows desktop apps that make zero network calls of their own (Microsoft handles Store purchase, licensing, and updates). Data is stored in ordinary JSON / Markdown files in a folder you choose, with optional password encryption on disk.
-  - **Tynkr Inkpress:** Windows 10 version 2004 (build 19041) or later (x64) desktop app with no account, telemetry, or analytics sent to us. Its own code makes no network calls except downloading remote web-linked images during print PDF export (use local images to avoid any connection); it uses Microsoft Edge WebView2 (which includes SmartScreen) and Edge or Chrome for print PDF export. Files in `Documents\Tynkr Inkpress` and per-book `.inkpress.json` sidecars are not encrypted (protected by your Windows account).
+  - **Tynkr Ledger, Vault, Hearth, and Forge:** Windows 10/11 64-bit (x64) desktop apps that make zero network calls of their own (Microsoft handles Store purchase, licensing, and updates). Data is stored in ordinary files in a folder you choose (note: Windows may auto-sync Documents to OneDrive unless you pick another folder; bring-your-own file sync is supported). App lock plus optional zero-knowledge AES-256-GCM encryption (password + one-time 64-character recovery key) is available — if both are lost, encrypted data is unrecoverable.
+  - **Tynkr Inkpress:** Windows 10/11 64-bit (x64, Windows 10 v2004 build 19041 or later) desktop app with English-language UI only and no accounts, telemetry, analytics, or crash reports sent to Built by Josh Studio LLC. Its own code makes no network calls except downloading remote web-linked images during print PDF export (use local images to avoid any connection); it uses Microsoft Edge WebView2 (which includes SmartScreen) and local Microsoft Edge or Google Chrome with Paged.js for print PDF export. Files in `Documents\Tynkr Inkpress` and per-book `.inkpress.json` sidecars are not encrypted and have no password lock (protected by your Windows account).
 
 This site (`tynkr.builtbyjoshstudio.com`) covers the desktop apps only. Broader studio products (Notion OS templates, Excel/Google Sheets workbooks, guided print planners, zodiac art, books, and cookbook) live at `builtbyjoshstudio.com`. Summary index: https://tynkr.builtbyjoshstudio.com/llms.txt.
 
 ## 5-App Comparison Matrix
 
-| App | Focus | On-disk format | Network activity | Encryption | Model & status |
+| App | Focus | On-disk format | Network & OneDrive nuance | Encryption & lock | Model & status |
 | --- | --- | --- | --- | --- | --- |
-| Tynkr Ledger (`/ledger/`) | Personal Finance OS | Yearly & monthly JSON + `attachments/` in your chosen folder | 100% offline; zero network calls of its own | Optional password encryption on disk | Pay-once · Coming soon (Microsoft Store) |
-| Tynkr Vault (`/vault/`) | Second Brain OS | Plain Markdown (`.md`) notes + JSON metadata & local search index | 100% offline; zero network calls of its own | Optional password encryption on disk | Pay-once · Coming soon (Microsoft Store) |
-| Tynkr Hearth (`/hearth/`) | Homebuyer OS | 8 plain JSON files + `property_images/` (`.zip` & CSV export) | 100% offline; zero network calls of its own | Optional password encryption on disk | Pay-once · Coming soon (Microsoft Store) |
-| Tynkr Forge (`/forge/`) | Small Business OS | Flat JSON files per module + `vault/` folder for receipts & docs | 100% offline; zero network calls of its own | Optional password encryption on disk | Pay-once · Coming soon (Microsoft Store) |
-| Tynkr Inkpress (`/inkpress/`) | Book Formatting | Reads `.docx`/`.doc`/`.odt`/`.pdf`/`.md`/`.txt`; writes EPUB 3, print PDF, HTML, ZIP & `.inkpress.json` | Downloads remote web-linked images during print PDF export only; uses WebView2 & Edge/Chrome | Not encrypted (protected by Windows account) | Pay-once · Coming soon (Microsoft Store) |
+| Tynkr Ledger (`/ledger/`) | Personal Finance OS | Local JSON files + attachments in your chosen folder (ZIP backup/restore) | Makes no network calls of its own (Microsoft Store handles purchase/updates; Windows may sync Documents to OneDrive unless you pick another folder) | App lock + optional zero-knowledge AES-256-GCM (password + 64-char recovery key; unrecoverable if both lost) | Pay-once, single complete tier · Coming soon (Microsoft Store) |
+| Tynkr Vault (`/vault/`) | Second Brain OS | Local vault folder: plain Markdown (`.md`), app-lock-only, or encrypted (ZIP backup/restore) | Makes no network calls of its own (Microsoft Store handles purchase/updates; Windows may sync Documents to OneDrive unless you pick another folder) | Plain Markdown, app-lock-only, or optional AES-256-GCM (password + 64-char recovery key; unrecoverable if both lost) | Pay-once, single complete tier · Coming soon (Microsoft Store) |
+| Tynkr Hearth (`/hearth/`) | Homebuyer OS | Local JSON files + saved property photos in your chosen folder (CSV & full bundle backup/restore) | Makes no network calls of its own (Microsoft Store handles purchase/updates; Windows may sync Documents to OneDrive unless you pick another folder) | App lock + optional zero-knowledge AES-256-GCM (password + 64-char recovery key; unrecoverable if both lost) | Pay-once, single complete tier · Coming soon (Microsoft Store) |
+| Tynkr Forge (`/forge/`) | Small Business OS (USD only) | Selectable live data folder + Document Vault (ZIP backup/restore) | Makes no network calls of its own (Microsoft Store handles purchase/updates; Windows may sync Documents to OneDrive unless you pick another folder) | App lock + optional zero-knowledge AES-256-GCM (password + 64-char recovery key; unrecoverable if both lost) | Pay-once, single complete tier · Coming soon (Microsoft Store) |
+| Tynkr Inkpress (`/inkpress/`) | Book Formatting | Reads `.docx`/`.doc`/`.odt`/`.pdf`/`.md`/`.txt`; exports EPUB 3, print PDF, web reader HTML, ZIP & `.inkpress.json` | Downloads remote web-linked images during print PDF export only; uses WebView2 & Edge/Chrome | Not encrypted (protected by Windows account) | Pay-once, single complete tier · Coming soon (Microsoft Store) |
 
 ## The apps
 
-- [Tynkr Ledger — Personal Finance OS](https://tynkr.builtbyjoshstudio.com/ledger/): Personal finance on your own disk: transactions, budgets, bills, debt payoff, net worth. Local-first Windows app — no cloud, no accounts, no subscription.
-- [Tynkr Vault — Second Brain OS](https://tynkr.builtbyjoshstudio.com/vault/): Notes in plain Markdown files you own, with tasks, weekly reviews, and typo-tolerant search. Local-first Windows app — no cloud or subscription.
-- [Tynkr Hearth — Homebuyer OS](https://tynkr.builtbyjoshstudio.com/hearth/): Map your home purchase on your own PC: mortgage math, loan comparison, cash-to-close, roadmap, and document checklist. Local-first Windows app.
-- [Tynkr Forge — Small Business OS](https://tynkr.builtbyjoshstudio.com/forge/): Inventory, purchase orders, CRM, proposals, PDF invoices, projects, contracts, and expenses — one local-first Windows app for solo owners, with no monthly fee. No cloud, no accounts, no subscription. Features, in order: inventory with stock levels and reorder targets, vendors and purchase orders, customer CRM and sales pipeline, proposals, PDF invoices and recurring invoice templates, projects and time tracking, financial dashboard, contracts, expenses with receipts, reminders, and several businesses in one app.
-- [Tynkr Inkpress — Book Formatting](https://tynkr.builtbyjoshstudio.com/inkpress/): Format manuscripts into EPUB 3 ebooks, KDP paperback print PDFs, and author-site web pages with live previews. Local-first Windows desktop app with Clean, Styled, and three framed editions (Ashveil, Systemfall, Sootline).
+- [Tynkr Ledger — Personal Finance OS](https://tynkr.builtbyjoshstudio.com/ledger/): Windows 10/11 (64-bit) personal finance app on your own disk. Personal/household use only — not financial, tax, or legal advice.
+- [Tynkr Vault — Second Brain OS](https://tynkr.builtbyjoshstudio.com/vault/): Windows 10/11 (64-bit) local Markdown vault, tasks, search, version history, and ZIP backups. Personal/household use — not a compliance system of record.
+- [Tynkr Hearth — Homebuyer OS](https://tynkr.builtbyjoshstudio.com/hearth/): Windows 10/11 (64-bit) homebuyer planning app. Estimates only; personal/household use only — not a lender, broker, attorney, or financial/tax advisor.
+- [Tynkr Forge — Small Business OS](https://tynkr.builtbyjoshstudio.com/forge/): Single-user Windows 10/11 (64-bit) business app (USD only; no real-time collaboration or mobile companion app). Internal operations of businesses you own or operate; not accounting, tax, or legal advice, or an audit-ready system of record.
+- [Tynkr Inkpress — Book Formatting](https://tynkr.builtbyjoshstudio.com/inkpress/): Windows 10/11 (64-bit) manuscript formatting app (English-language UI only). 100% user ownership (embedded SIL OFL fonts cannot be sold standalone).
 
 ## Suite FAQs
 
 Q: How does pricing work across the Tynkr desktop apps?
-A: Every Tynkr app uses a pay-once model — a one-time purchase per app through the Microsoft Store when it launches. Bug fixes are always free, major version upgrades are a separate purchase, and there are no subscriptions, no accounts, and no in-app upgrades.
+A: Every Tynkr app uses a pay-once model — a one-time purchase per app through the Microsoft Store when it launches, delivered as a single complete tier with every feature unlocked. There are no subscriptions, no accounts, no sign-in, no ads, no in-app purchases, and no free trials; updates arrive through the Microsoft Store.
 Q: Where will the Tynkr apps be available, and when do they launch?
-A: All five Tynkr apps are in development and coming soon for Windows. They will be certified, signed, sold, and delivered only through the Microsoft Store, with updates delivered automatically through the Store. You can join the Tynkr Tools & Co Substack list below for launch notifications.
-Q: Do the Tynkr apps work offline or send data over the internet?
-A: None of the five apps have accounts, telemetry, or analytics, and none send your data to Built by Josh Studio LLC. Tynkr Ledger, Vault, Hearth, and Forge make no network calls of their own and work completely offline. Tynkr Inkpress makes one exception: during print PDF export, it downloads remote images linked from the web in your manuscript (use local images on your PC to avoid any connection); Inkpress also uses Microsoft Edge WebView2 (which includes SmartScreen) and Microsoft Edge or Google Chrome for print PDF export.
+A: All five Tynkr apps are in development for Windows 10/11 64-bit (x64) desktop PCs. They will be certified, signed, sold, and delivered only through the Microsoft Store, with updates delivered automatically through the Store. You can join the Tynkr Tools & Co Substack list below for launch notifications.
+Q: How do the Tynkr apps handle internet access, telemetry, and OneDrive?
+A: None of the five apps have accounts, telemetry, analytics, or crash reports sent to Built by Josh Studio LLC. Tynkr Ledger, Vault, Hearth, and Forge make no network calls of their own (Windows may auto-sync the Documents folder to OneDrive unless you pick another folder, and bring-your-own file sync is supported). Tynkr Inkpress makes one exception: during print PDF export, it downloads remote images linked from the web in your manuscript (use local images on your PC to avoid any connection); Inkpress also uses Microsoft Edge WebView2 (which includes SmartScreen) and Microsoft Edge or Google Chrome for print PDF export.
 Q: Where are my files stored, and does Tynkr encrypt them?
-A: Every Tynkr app stores your work in ordinary files on your own Windows PC — JSON, Markdown, EPUB, PDF, and HTML — and uninstalling an app leaves your data in place. Tynkr Ledger, Vault, Hearth, and Forge save in a folder you choose and offer optional password protection that encrypts your files on disk. Tynkr Inkpress saves preferences and default exports in Documents\Tynkr Inkpress plus a .inkpress.json sidecar next to each manuscript without encrypting them; those files are protected by your Windows account.
+A: Every Tynkr app stores your work in ordinary files on your Windows PC — JSON, Markdown, EPUB, PDF, and HTML — and uninstalling an app leaves your data in place. Tynkr Ledger, Vault, Hearth, and Forge save in a folder you choose (note: Windows may auto-sync Documents to OneDrive unless you pick another folder) and offer app lock plus optional zero-knowledge AES-256-GCM encryption using your password and a one-time 64-character recovery key. If you lose both your password and recovery key, no one — including Built by Josh Studio LLC — can recover your encrypted data. Tynkr Inkpress saves preferences and default exports in Documents\Tynkr Inkpress plus a .inkpress.json sidecar next to each manuscript without encryption or password lock; those files are protected by your Windows account.
 
 ## Site pages
 
 - [Tynkr desktop apps — home](https://tynkr.builtbyjoshstudio.com/): Suite overview, comparison table, Suite FAQ, and launch-notification signup.
 - [Privacy Policy](https://tynkr.builtbyjoshstudio.com/privacy/): The apps collect nothing; this website runs standard analytics only; launch-list emails live on Substack; Etsy, Lemon Squeezy and the Microsoft Store handle their own checkout data; the Microsoft Store shares no buyer names or emails with us.
-- [Website Terms of Use](https://tynkr.builtbyjoshstudio.com/terms/): Terms for this marketing site (the apps ship with their own EULA).
+- [Website Terms of Use](https://tynkr.builtbyjoshstudio.com/terms/): Terms for this marketing site referencing each app's "Before You Start" EULA (effective November 30, 2026).
 
 ## Beyond the suite
 
@@ -66,87 +66,86 @@ Email: support@builtbyjoshstudio.com
 
 ## App details and FAQs
 
-### Tynkr Ledger
+### Tynkr Ledger (v1.0.1)
 URL: https://tynkr.builtbyjoshstudio.com/ledger/
-What it is: Personal finance on your own disk: transactions, budgets, bills, debt payoff, net worth. Local-first Windows app — no cloud, no accounts, no subscription.
-Platform: Windows · category: FinanceApplication · status: in development (not yet released); pay-once model (one-time purchase when it ships).
+What it is: Command Center (KPIs, Net Worth, Emergency Fund Coverage, Debt-to-Income), Financial Calendar, Accounts, Monthly Budget, Transactions (manual + CSV/OFX import + rule-based classifier/normalizer + receipt/doc attachments), Bills, Debt Payoff, Sinking Funds, Net Worth, Goals, 50/30/20, Reports (PDF/print/export), multiple local profiles, optional AES-256-GCM + app lock, and ZIP backup/restore. Personal/household use only; not financial/tax/legal advice.
+Platform: Windows 10/11 (64-bit) · category: FinanceApplication · status: in development (not yet released); one-time Microsoft Store purchase, single complete tier.
 Q: Does Ledger connect to my bank?
-A: No. Ledger never asks for bank credentials and makes no network requests to financial institutions. You import transactions by downloading a CSV, OFX or QFX file from your bank’s website and opening it in Ledger.
+A: No. Ledger never asks for bank credentials and makes no network requests to financial institutions. You enter transactions manually or import a CSV or OFX file downloaded from your bank.
 Q: Where is my financial data stored?
-A: In JSON files in a folder you choose on your own machine — one file per year of transactions, plus files for budgets, bills, debts and settings. You can open, back up, or move them with any tool. If you turn on optional encryption, the files are encrypted with your password.
+A: In local JSON files and attachment folders inside a directory you choose on your Windows PC. Windows may auto-sync the Documents folder to OneDrive unless you pick another folder. You can turn on app lock plus optional zero-knowledge AES-256-GCM encryption (using your password and a one-time 64-character recovery key) — if you lose both, your encrypted data cannot be recovered.
 Q: Is there a subscription?
-A: No. Ledger is a one-time purchase when it launches. Bug fixes are always free; major version upgrades are a separate purchase. There is no account and no recurring billing.
-Q: Does it work offline?
-A: Yes. The app needs no internet connection and makes no network calls of its own. Updates arrive through the Microsoft Store when you're online. Airplane mode is a supported configuration.
+A: No. Ledger is a one-time Microsoft Store purchase — a single complete tier with every module unlocked, no accounts, no sign-in, no ads, no in-app purchases, and no free trials. Updates arrive through the Microsoft Store.
+Q: How does Ledger handle internet access?
+A: Ledger makes no network calls of its own and sends no telemetry, analytics, or crash reports to Built by Josh Studio LLC. Updates arrive through the Microsoft Store when you are online.
 Q: Can I get my data out?
-A: It was never locked in. Your data is already JSON on your disk (or encrypted JSON, if you turn encryption on), and you can back it all up as a single file anytime. If you stop using Ledger, your files keep working with anything that reads JSON.
+A: Yes. Your unencrypted workspace stays in standard local JSON files, and you can print or export reports and create a full ZIP backup & restore archive anytime.
 
-### Tynkr Vault
+### Tynkr Vault (v1.2.1)
 URL: https://tynkr.builtbyjoshstudio.com/vault/
-What it is: Notes in plain Markdown files you own, with tasks, weekly reviews, and typo-tolerant search. Local-first Windows app — no cloud or subscription.
-Platform: Windows · category: BusinessApplication · status: in development (not yet released); pay-once model (one-time purchase when it ships).
-Q: Are my notes stored in a database?
-A: No. Your notes are plain Markdown files in a folder you choose. Vault keeps a local search index for speed, but the files themselves are the source of truth — readable by any editor. If you turn on encryption, the files are encrypted on disk and Vault unlocks them with your password.
-Q: Can I use Vault with an existing folder of Markdown files?
-A: Yes — import them. Choose the .md files you want and Vault copies each one into your vault as a note, titled with its file name. Your original files aren’t moved or changed.
-Q: How do I sync notes between machines?
-A: However you like — the vault is just a folder, so any file sync you already trust works. Vault itself never syncs anything and never sends your notes anywhere.
+What it is: Local vault folder (plain Markdown, app-lock-only, or AES-256-GCM encrypted); Views: Home, Inbox, Calendar, Weekly Review, All Notes, Favorites, Recent, Tasks (Today, Upcoming, Overdue, Completed; recurring), Vault Health, Archive, Trash; full-text search (SQLite FTS5 unencrypted / in-memory encrypted); note version history & restore; import MD, TXT, CSV tasks; export MD, TXT, PDF, CSV tasks, JSON; full vault ZIP backup & restore with auto pre-restore snapshot. Personal/household use — not a compliance system of record.
+Platform: Windows 10/11 (64-bit) · category: BusinessApplication · status: in development (not yet released); one-time Microsoft Store purchase, single complete tier.
+Q: How does Vault store my notes, and does it use a database?
+A: You can run your local vault folder in plain Markdown, app-lock-only, or zero-knowledge AES-256-GCM encrypted mode (with your password and a one-time 64-character recovery key). Windows may auto-sync the Documents folder to OneDrive unless you pick another folder. If you turn on AES-256-GCM encryption and lose both your password and recovery key, no one — including Built by Josh Studio LLC — can recover your encrypted data.
+Q: What formats can Vault import, export, and back up?
+A: Vault imports Markdown (.md), plain text (.txt), and CSV task files, and exports to Markdown (.md), plain text (.txt), PDF, CSV tasks, and JSON. You can also create and restore a full-vault ZIP backup anytime — with an automatic pre-restore snapshot before overwriting your vault.
+Q: How can I move or sync notes between machines?
+A: Vault itself never syncs anything and makes no network calls of its own. Your vault lives in a folder you choose on your Windows PC, so bring-your-own file sync or full-vault ZIP backup & restore works however you prefer.
 Q: Is there a subscription?
-A: No. Vault is a one-time purchase when it launches. Bug fixes are always free; major version upgrades are a separate purchase. No account, no recurring billing.
-Q: Does it work offline?
-A: Yes. The app needs no internet connection and makes no network calls of its own. Updates arrive through the Microsoft Store when you're online.
+A: No. Vault is a one-time Microsoft Store purchase — a single complete tier with every view and feature unlocked, no accounts, no sign-in, no ads, no in-app purchases, and no free trials. Updates arrive through the Microsoft Store.
+Q: How does Vault handle internet access?
+A: Vault makes no network calls of its own and sends no telemetry, analytics, or crash reports to Built by Josh Studio LLC. Updates arrive through the Microsoft Store when you are online.
 
-### Tynkr Hearth
+### Tynkr Hearth (v1.2.1)
 URL: https://tynkr.builtbyjoshstudio.com/hearth/
-What it is: Map your home purchase on your own PC: mortgage math, loan comparison, cash-to-close, roadmap, and document checklist. Local-first Windows app.
-Platform: Windows · category: BusinessApplication · status: in development (not yet released); pay-once model (one-time purchase when it ships).
+What it is: Control Panel, Buyer Profile, Income & Debt, Mortgage Calculator, Down Payment Planner, Cash to Close, Amortization, Loan Comparison (Conventional, FHA, VA, USDA with income-cap/rural eligibility checks), Rent vs. Buy, Saved Properties / Property CRM (with local photos), Decision Lab, Roadmap, Documents, Data & Reports (CSV export, full bundle backup/restore), optional AES-256-GCM encryption + app lock. Estimates only; personal/household use only; not a lender, broker, attorney, or advisor.
+Platform: Windows 10/11 (64-bit) · category: BusinessApplication · status: in development (not yet released); one-time Microsoft Store purchase, single complete tier.
 Q: Is Hearth a mortgage lender or broker?
-A: No. Hearth is planning software. It doesn’t sell loans, take referral fees, or send your information to lenders — it has no way to, since nothing leaves your machine.
-Q: Where do my documents live?
-A: Wherever you already keep them. Hearth doesn’t store your documents — it tracks a checklist of the eleven a purchase usually needs, with a status and a note for each. Your PDFs stay in your own folders.
-Q: Are the mortgage numbers accurate?
-A: The math is standard amortization plus the taxes, insurance, PMI, and fee figures you enter. It’s a planning estimate — your lender’s Loan Estimate is the binding document.
+A: No. Hearth is personal/household planning software that produces estimates only — it is not a lender, broker, attorney, or financial advisor. It never sells loans, takes referral fees, or makes network calls to send your figures anywhere.
+Q: Where do my documents and files live?
+A: Hearth tracks a purchase document checklist with status and notes while your actual PDFs stay in your own folders. Your Hearth workspace and saved property photos stay in a local folder you choose (note: Windows may auto-sync Documents to OneDrive unless you pick another folder), with app lock plus optional zero-knowledge AES-256-GCM encryption using your password and a one-time 64-character recovery key — if you lose both, your encrypted data is unrecoverable.
+Q: Are the numbers binding lender quotes?
+A: No — all outputs are planning estimates only based on the figures and assumptions you enter. Verify rates, closing costs, and eligibility rules directly with your lender, agent, or attorney.
 Q: Is there a subscription?
-A: No. Hearth is a one-time purchase when it launches. Bug fixes are always free; major version upgrades are a separate purchase. No account, no recurring billing.
-Q: What happens to my data after I close?
-A: It stays yours. Your JSON files and property photos stay in your data folder as a record of the purchase — and you can export a .zip backup or CSVs any time.
+A: No. Hearth is a one-time Microsoft Store purchase — a single complete tier with every view unlocked, no accounts, no sign-in, no ads, no in-app purchases, and no free trials. Updates arrive through the Microsoft Store.
+Q: How can I export or back up my Hearth data?
+A: Open Data & Reports inside Hearth to export CSV files or create and restore a full bundle backup archive anytime. Your local data stays in your folder even if you uninstall the app.
 
-### Tynkr Forge
+### Tynkr Forge (v1.1.1 — Store Build)
 URL: https://tynkr.builtbyjoshstudio.com/forge/
-What it is: Inventory, purchase orders, CRM, proposals, PDF invoices, projects, contracts, and expenses — one local-first Windows app for solo owners, with no monthly fee. No cloud, no accounts, no subscription.
-Features, in order: inventory with stock levels and reorder targets, vendors and purchase orders, customer CRM and sales pipeline, proposals, PDF invoices and recurring invoice templates, projects and time tracking, financial dashboard, contracts, expenses with receipts, reminders, and several businesses in one app.
-Platform: Windows · category: BusinessApplication · status: in development (not yet released); pay-once model (one-time purchase when it ships).
-Q: Can Forge send invoices by email?
-A: Forge generates the invoice as a PDF you send however you already email — it doesn’t send mail itself or route your client data through any server.
+What it is: CRM (customers & activities), Sales Pipeline, Proposals & Quotes, Projects & Time, Inventory (barcode/SKU lookup), Vendors, Purchase Orders, Invoices (recurring, PDF/print), Financial Dashboard, Planning & Goals (budgets, tax reserves, close periods), Calendar & Tasks, Reports & Export (CSV/PDF/packets), Marketing (campaigns), Launch Planner, Knowledge Base, Document Vault, Settings, selectable live data folder + ZIP backup/restore + app lock + optional AES-256-GCM. USD only; single-user Windows desktop app (no real-time collaboration or mobile companion app). Internal operations of businesses you own or operate; not accounting/tax/legal advice or an audit-ready system of record.
+Platform: Windows 10/11 (64-bit) · category: BusinessApplication · status: in development (not yet released); one-time Microsoft Store purchase, single complete tier.
+Q: Can Forge send invoices by email or process payments?
+A: No. Forge generates recurring or one-off invoices as PDF or print documents (USD only) that you send yourself through your own email — it makes no network calls of its own, does not send email, and does not process payments.
 Q: Where does my business data live?
-A: In flat JSON files on your disk — one per module — plus a vault folder where receipts and documents sit as ordinary files. Back it up with whatever you already use.
-Q: Can multiple people use it?
-A: Forge is built for solo owners and works on one machine at a time. Because the data is flat files, you can share the folder between machines with your own sync — but there’s no multi-user server, by design.
+A: Inside a selectable live data folder and Document Vault on your Windows PC, with ZIP backup & restore built in. Windows may auto-sync Documents to OneDrive unless you pick another folder. You can turn on app lock plus optional zero-knowledge AES-256-GCM encryption (using your password and a one-time 64-character recovery key) — if you lose both, your encrypted data is unrecoverable.
+Q: Is Forge single-user, and is there a mobile companion?
+A: Forge is a single-user Windows desktop app built for internal operations of businesses you own or operate (USD only) — there is no real-time collaboration or mobile companion app. Use built-in ZIP backup & restore when moving or archiving your workspace.
 Q: Is there a subscription?
-A: No. Forge is a one-time purchase when it launches. Bug fixes are always free; major version upgrades are a separate purchase. No account, no recurring billing.
-Q: Does it work offline?
-A: Yes. The app needs no internet connection and makes no network calls of its own. Updates arrive through the Microsoft Store when you're online.
+A: No. Forge is a one-time Microsoft Store purchase — a single complete tier with every view unlocked, no accounts, no sign-in, no ads, no in-app purchases, and no free trials. Updates arrive through the Microsoft Store.
+Q: How does Forge handle internet access?
+A: Forge makes no network calls of its own and sends no telemetry, analytics, or crash reports to Built by Josh Studio LLC. Updates arrive through the Microsoft Store when you are online.
 
-### Tynkr Inkpress
+### Tynkr Inkpress (v1.0.0 — Store Build)
 URL: https://tynkr.builtbyjoshstudio.com/inkpress/
-What it is: Format manuscripts into EPUB 3 ebooks, KDP paperback print PDFs, and author-site web pages with live previews. Local-first Windows desktop app.
-Platform: Windows 10 version 2004 (build 19041) or later (x64) · category: DesignApplication · status: coming soon to the Microsoft Store; pay-once model (one-time purchase when it ships).
-Q: Which manuscript formats can Inkpress open, and does it change my file?
-A: Inkpress opens Word (.docx or .doc), Google Docs (.odt or .docx download), PDF, Markdown and plain-text files. Your original manuscript is never modified — when you save changes in your usual editor, Inkpress reloads the manuscript automatically, and saves each book's layout settings in a .inkpress.json sidecar file next to it.
-Q: How does Inkpress handle privacy, internet access and SmartScreen?
-A: Inkpress has no account, no telemetry and no analytics, and it sends nothing to us. The app's own code makes no network connections, with one exception: when you make a print PDF, any image your manuscript links to on the web is downloaded from the site that hosts it so it appears in the PDF (that site can see your IP address). The live preview loads nothing from the internet, and the EPUB leaves web images out — use images stored on your PC to avoid any connection. The window uses the Microsoft Edge WebView2 Runtime, which sends diagnostic data to Microsoft under your Windows diagnostic-data settings and includes Microsoft Defender SmartScreen, and print PDF export runs Microsoft Edge or Google Chrome in the background under their own privacy terms.
-Q: Where are my files stored, and are they encrypted?
-A: Preferences, your recent-books list, the sample book and default exports stay in Documents\Tynkr Inkpress, and each book's settings live in a .inkpress.json file next to its manuscript. These are ordinary files protected by your Windows account — Inkpress does not encrypt them, and uninstalling Inkpress does not remove them.
+What it is: Inputs: `.docx`, `.doc`, `.odt`, `.pdf`, `.md`, `.txt` (never modifies original; auto-reloads). Outputs: EPUB 3 (generated typographic or custom JPG/PNG/SVG cover), Print Interior (HTML + KDP Print PDF via local Edge/Chrome + Paged.js), Author-site Web Reader page, Delivery/Buyer ZIP. 5 Book Looks: Clean, Styled, and 3 Framed Editions (Ashveil, Systemfall, Sootline — SVG ornamental rules/frames, no stock/AI art). 6 custom SIL OFL font pairings + Edition default, drop caps, page borders, 8 accent presets. 5 KDP trim sizes (`6x9`, `5.5x8.5`, `5.25x8`, `5x8`, `6.14x9.21 in`), White/Cream paper, Large Print (16pt), live page count/spine/gutter, live print spread + Paper/Sepia/Night ebook previews, 9 Front & Back Matter sections, click-to-jump preflight checks, Ctrl+K, F5, built-in sample story. Storage in `Documents\Tynkr Inkpress` + `.inkpress.json`. 100% user ownership (embedded SIL OFL fonts cannot be sold standalone). English-language UI only; no encryption/password lock; no wraparound covers; no DOCX/MOBI/KPF export.
+Platform: Windows 10/11 64-bit (x64, Windows 10 v2004 build 19041 or later) · category: DesignApplication · status: coming soon to the Microsoft Store; one-time purchase, single complete tier.
+Q: Which manuscript formats can Inkpress open, and does it modify my file?
+A: Inkpress opens .docx, .doc, .odt, .pdf, .md, and .txt files. Your original manuscript is never modified — when you save changes in your editor, Inkpress auto-reloads it and saves each book's layout settings in a .inkpress.json file next to the manuscript.
+Q: How does Inkpress handle privacy, internet access, and SmartScreen?
+A: Inkpress has no account, no telemetry, no analytics, and sends no crash reports to Built by Josh Studio LLC. The app's own code makes no network connections, with one exception: when exporting a print PDF, any remote image linked from the web in your manuscript is fetched so it appears in the PDF (use local images on your PC to avoid any connection). Live preview loads nothing from the web. The window uses Microsoft Edge WebView2 (which follows your Windows diagnostic-data settings and includes Microsoft Defender SmartScreen), and print PDF export runs local Microsoft Edge or Google Chrome under their own privacy terms.
+Q: Where are my files stored, are they encrypted, and who owns the exports?
+A: App storage lives in Documents\Tynkr Inkpress alongside a per-book .inkpress.json file next to each manuscript (note: Windows may auto-sync Documents to OneDrive). Inkpress has no encryption or password lock; these are ordinary files protected by your Windows account, and uninstalling Inkpress leaves them in place. You keep 100% ownership of your exported books (bundled SIL OFL fonts cannot be sold standalone).
 Q: What are the Windows requirements?
-A: Windows 10 version 2004 (build 19041) or later on 64-bit (x64) Windows, with a display that fits a 1100 × 720 window (English-language interface). The UI uses Microsoft Edge WebView2 (preinstalled on Windows 11 and most Windows 10 PCs), and print PDF export uses Microsoft Edge (included with Windows) or Google Chrome. Other export formats need no browser.
-Q: Does Inkpress write, edit, or build full paperback cover wraps?
-A: No. Inkpress lays out your book — it does not write, edit or proofread your prose, and it does not create full wraparound paperback covers. It can generate a typographic ebook cover from your title and author (or use your own JPG, PNG or SVG cover), and gives you estimated page count, spine width and inside gutter while you format. Always check the final print PDF in KDP's own previewer before publishing.
-Q: Is there a subscription or in-app upgrade?
-A: No. Tynkr Inkpress is coming soon to the Microsoft Store as a one-time purchase with every edition, font pairing, border option and export format included. Bug fixes are always free; major version upgrades are a separate purchase. There are no in-app purchases, no license keys to enter and no recurring billing; updates arrive through the Microsoft Store.
+A: Windows 10/11 64-bit (x64) desktop (Windows 10 version 2004, build 19041 or later), English-language UI only. The window uses Microsoft Edge WebView2, and print PDF export uses local Microsoft Edge or Google Chrome with Paged.js. Other export formats need no browser.
+Q: What does Inkpress NOT do?
+A: Inkpress lays out your book — it does not write, edit, or proofread your text, it does not create full wraparound paperback covers, it does not export DOCX, MOBI, or KPF files, and it makes no guarantee of KDP acceptance. It generates a typographic ebook cover (or uses your JPG, PNG, or SVG cover) and estimates page count, spine width, and gutter; always inspect the final print PDF in KDP's own previewer before publishing.
+Q: Is there a subscription or in-app purchase?
+A: No. Tynkr Inkpress is coming soon to the Microsoft Store as a one-time purchase — a single complete tier with all 5 book looks, font pairings, border options, accent presets, and export formats included. There are no subscriptions, no accounts, no sign-in, no ads, no in-app purchases, and no free trials; updates arrive through the Microsoft Store.
 
 ## Shared contract
 
-- On your machine: Ledger, Vault, Hearth and Forge keep flat files in a folder you choose; Inkpress keeps preferences and default exports in Documents\Tynkr Inkpress plus a .inkpress.json sidecar next to each manuscript.
-- No cloud, no accounts, no subscriptions, no telemetry: none of the apps send us your data. Ledger, Vault, Hearth and Forge make no network calls of their own; Inkpress only downloads remote web images linked in a manuscript during print PDF export (plus WebView2 diagnostic data/SmartScreen and Edge or Chrome for PDF export). Microsoft handles the purchase, license, and updates through the Microsoft Store.
-- Pay-once model (one-time purchase per app when released); every app will be certified, signed, and delivered by the Microsoft Store, with updates through the Store automatically.
-- Publisher: Built by Josh Studio LLC (Tynkr Tools & Co brand); support: support@builtbyjoshstudio.com.
+- Publisher: Built by Josh Studio LLC, which publishes its products under the Tynkr Tools & Co brand · Support: support@builtbyjoshstudio.com.
+- On your machine: Ledger, Vault, Hearth, and Forge save in a folder you choose (Windows may auto-sync Documents to OneDrive unless you pick another folder; app lock + optional zero-knowledge AES-256-GCM encryption with password + 64-character recovery key, unrecoverable if both lost); Inkpress stores preferences/exports in Documents\Tynkr Inkpress plus per-book .inkpress.json without encryption or password lock.
+- Privacy & network: No accounts, telemetry, analytics, or crash reports sent to Built by Josh Studio LLC. Ledger, Vault, Hearth, and Forge make no network calls of their own; Inkpress only downloads remote web images linked in a manuscript during print PDF export (plus WebView2/SmartScreen and local Edge/Chrome for PDF export). Microsoft handles Store purchases, licensing, and updates.
+- Pay-once model: One-time purchase per app via the Microsoft Store, single complete tier — no subscriptions, no accounts, no sign-in, no ads, no in-app purchases, and no free trials.
