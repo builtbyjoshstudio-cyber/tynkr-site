@@ -212,7 +212,7 @@
           <h1>Tynkr<br>Vault</h1>
         </div>
       </div>
-      <p class="hero-sub">Notes in plain Markdown files you own, with tasks and weekly reviews built in — and search that finds a note by its title, typos and all, or by the words inside it.</p>
+      <p class="hero-sub">Escape cloud-locked note apps and sluggish web wrappers. Plain Markdown notes, linked tasks, typo-tolerant search, and weekly reviews — living in an ordinary folder you own on your PC.</p>
       <div class="hero-cta">
         <a class="btn primary" href="#beta">Get notified <span class="arr">→</span></a>
         <a class="btn ghost" href="/">See all five apps</a>
@@ -391,16 +391,23 @@
   <!-- ===== BETA CTA ===== -->
   <section class="closing" id="beta" data-screen-label="Beta signup">
     <div class="wrap">
-      <h2 class="reveal">Want to know when <span class="em">Vault</span> launches?<br>We'll send one email.</h2>
-      <p class="reveal">Join the Tynkr list on Substack — we'll tell you the day it ships, and share what we're building along the way.</p>
+      <h2 class="reveal">Get notified when <span class="em">Vault</span> launches.</h2>
+      <p class="reveal">Coming soon to the Microsoft Store. Enter your email to continue to the Tynkr Tools &amp; Co list on Substack — we'll notify you when Vault ships and share build updates along the way.</p>
       <form class="beta-form reveal" id="beta-form">
         <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address">
-        <input type="hidden" name="app" value="vault">
-        <button class="btn primary" type="submit">Request invite <span class="arr">→</span></button>
+        <button class="btn primary" type="submit">Notify me on Substack <span class="arr">→</span></button>
       </form>
-      <p class="form-done" id="form-done">✓ You're on the list. One email, when it's ready. That's it.</p>
-      <p class="form-err" id="form-err">Something went wrong — nothing was sent. Please try again, or email <a href="mailto:support@builtbyjoshstudio.com">support@builtbyjoshstudio.com</a>.</p>
-      <p class="form-note">Free on Substack · one-click unsubscribe anytime</p>
+      <p class="form-note">Opens Substack with your email pre-filled · confirm once to join · free, unsubscribe anytime</p>
+      <aside class="live-bridge reveal" aria-label="Use live tools today">
+        <span class="live-bridge__eyebrow">Need it today?</span>
+        <h3>Build your system with our live Notion templates &amp; free tools</h3>
+        <p>Want a structured workspace right now? Try our pay-once Notion OS systems with Free Lite versions available, or browse our free browser-local tools directory.</p>
+        <div class="live-bridge__links">
+          <a class="btn primary" href="https://builtbyjoshstudio.com/products/creator-content-os.html">Creator Content OS (Free Lite) →</a>
+          <a class="btn ghost" href="https://builtbyjoshstudio.com/products/creator-os-full-stack.html">Creator OS Full Stack →</a>
+          <a class="btn ghost" href="https://tools.builtbyjoshstudio.com/">Free Browser Tools Directory →</a>
+        </div>
+      </aside>
     </div>
   </section>
 
@@ -435,7 +442,7 @@
             <img data-appfb="forge" src="/assets/tynkr-forge-300.png" alt="Tynkr Forge icon" width="300" height="300">
             <div><span class="name">Tynkr Forge</span><span class="os">Small Business OS</span></div>
           </div>
-          <p class="desc">Inventory, orders and invoicing, with no monthly fee.</p>
+          <p class="desc">Inventory, POs, CRM, proposals, PDF invoices, projects, contracts, and expenses — no monthly fee.</p>
         </a>
 
         <a class="app-card more-card reveal" style="--ac:var(--c-inkpress)" href="/inkpress/">
@@ -533,88 +540,6 @@
     btn.disabled = true; btn.firstChild.textContent = 'Taking you there… ';
     window.location.href = SUBSTACK_SUBSCRIBE + '?email=' + encodeURIComponent(email);
   });
-
-  // ---- fintech instrument layer: count-ups, spark reveal, progress fill, live tx ----
-  const easeOut = t => 1 - Math.pow(1 - t, 3);
-
-  function countUp(el, target, dur, fmt) {
-    if (reduce) { el.textContent = fmt(target); return; }
-    const t0 = performance.now();
-    (function frame(now) {
-      const p = Math.min((now - t0) / dur, 1);
-      el.textContent = fmt(target * easeOut(p));
-      if (p < 1) requestAnimationFrame(frame);
-    })(t0);
-  }
-
-  const money = v => '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-
-  // net worth + spark + progress: trigger on first reveal of the suite
-  const suite = document.querySelector('.suite');
-  if (suite) {
-    const suiteIO = new IntersectionObserver((es) => {
-      es.forEach(en => {
-        if (!en.isIntersecting) return;
-        suiteIO.disconnect();
-        countUp(document.getElementById('networth'), 128414.30, 900, money);
-        document.getElementById('spark').classList.add('in');
-        requestAnimationFrame(() => document.getElementById('hearth-prog').classList.add('fill'));
-      });
-    }, { threshold: 0.3 });
-    suiteIO.observe(suite);
-  }
-
-  // stats band count-ups
-  const statrow = document.getElementById('statrow');
-  if (statrow) {
-    const statIO = new IntersectionObserver((es) => {
-      es.forEach(en => {
-        if (!en.isIntersecting) return;
-        statIO.disconnect();
-        statrow.querySelectorAll('[data-count]').forEach(el => {
-          const target = +el.dataset.count, sfx = el.dataset.suffix || '';
-          countUp(el, target, 900, v => Math.round(v) + sfx);
-        });
-      });
-    }, { threshold: 0.4 });
-    statIO.observe(statrow);
-  }
-
-  // live transaction feed — cycles while on screen, pauses off-viewport
-  const TX = [
-    { tt: 'Grocery Outlet', ss: 'Checking · Mar 4', amt: '−$86.12', neg: true },
-    { tt: 'Transfer to savings', ss: 'Transfer · Mar 5', amt: '+$150.00', neg: false },
-    { tt: 'Electric bill', ss: 'Bills · Mar 6', amt: '−$114.60', neg: true },
-    { tt: 'Freelance invoice', ss: 'Checking · Mar 7', amt: '+$975.00', neg: false },
-    { tt: 'Internet', ss: 'Bills · Mar 8', amt: '−$69.99', neg: true },
-    { tt: 'CSV import — 34 rows', ss: 'Chase · Mar 9', amt: '✓', neg: false }
-  ];
-  const stack = document.getElementById('txstack');
-  if (stack && !reduce) {
-    let txi = 0, timer = null;
-    const feedIO = new IntersectionObserver((es) => {
-      es.forEach(en => {
-        if (en.isIntersecting && !timer) timer = setInterval(tick, 6000);
-        if (!en.isIntersecting && timer) { clearInterval(timer); timer = null; }
-      });
-    }, { threshold: 0.2 });
-    feedIO.observe(stack);
-    function tick() {
-      const tx = TX[txi++ % TX.length];
-      const row = document.createElement('div');
-      row.className = 'mini enter';
-      row.innerHTML = '<div><div class="tt"></div><div class="ss"></div></div>' +
-        '<span class="amt" style="color:var(' + (tx.neg ? '--neg' : '--pos') + ')"></span>';
-      row.querySelector('.tt').textContent = tx.tt;
-      row.querySelector('.ss').textContent = tx.ss;
-      row.querySelector('.amt').textContent = tx.amt;
-      const rows = stack.querySelectorAll('.mini');
-      const last = rows[rows.length - 1];
-      last.classList.add('exit');
-      stack.prepend(row);
-      setTimeout(() => last.remove(), 320);
-    }
-  }
 
   // icon fallback — flat colored square with app initial if a PNG fails.
   // Runs on the error event AND on images that already 404'd before this

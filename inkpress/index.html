@@ -182,7 +182,7 @@
           "name": "Is there a subscription or in-app upgrade?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Tynkr Inkpress is coming soon to the Microsoft Store as a one-time purchase with every edition, font pairing, border option and export format included. There are no in-app purchases, no license keys to enter and no recurring billing; updates arrive through the Microsoft Store."
+            "text": "No. Tynkr Inkpress is coming soon to the Microsoft Store as a one-time purchase with every edition, font pairing, border option and export format included. Bug fixes are always free; major version upgrades are a separate purchase. There are no in-app purchases, no license keys to enter and no recurring billing; updates arrive through the Microsoft Store."
           }
         }
       ],
@@ -221,7 +221,7 @@
           <h1>Tynkr<br>Inkpress</h1>
         </div>
       </div>
-      <p class="hero-sub">Turn your manuscript into an EPUB 3 ebook, a print PDF at KDP paperback trim sizes and a web page for your author site. Choose a clean, styled or framed look, check it in a live page preview, and keep your work on your own PC.</p>
+      <p class="hero-sub">Skip Mac-only book formatters and cloud-locked layout subscriptions. Turn your manuscript into an EPUB 3 ebook, KDP paperback print PDF, and author-site web page with live previews — right on your Windows PC.</p>
       <div class="hero-cta">
         <a class="btn primary" href="#beta">Get notified <span class="arr">→</span></a>
         <a class="btn ghost" href="/">See all five apps</a>
@@ -357,7 +357,7 @@
             <tr><th scope="row">On-disk storage</th><td>Preferences, sample book, and default exports in <code>Documents\Tynkr Inkpress</code>; per-book layout settings in a <code>.inkpress.json</code> sidecar next to each manuscript</td></tr>
             <tr><th scope="row">Network &amp; runtime</th><td>No accounts, telemetry, or analytics sent to us; downloads remote web-linked images during print PDF export only (use local images to avoid); uses Microsoft Edge WebView2 (with SmartScreen) and Edge or Chrome for print PDF export</td></tr>
             <tr><th scope="row">Encryption</th><td>Not encrypted — ordinary files protected by your Windows account (uninstalling leaves files intact)</td></tr>
-            <tr><th scope="row">Purchase model</th><td>Pay-once model (one-time purchase with all editions, font pairings, borders, and export formats included); no subscription or in-app upgrades</td></tr>
+            <tr><th scope="row">Purchase model</th><td>Pay-once model (one-time purchase with all editions, font pairings, borders, and export formats included); bug fixes are always free; major version upgrades are a separate purchase; no subscription or in-app upgrades</td></tr>
             <tr><th scope="row">Distribution &amp; status</th><td>In development — coming soon exclusively through the Microsoft Store</td></tr>
           </tbody>
         </table>
@@ -384,7 +384,7 @@
 
         <details class="reveal"><summary>Does Inkpress write, edit, or build full paperback cover wraps?</summary><p>No. Inkpress lays out your book — it does not write, edit or proofread your prose, and it does not create full wraparound paperback covers. It can generate a typographic ebook cover from your title and author (or use your own JPG, PNG or SVG cover), and gives you estimated page count, spine width and inside gutter while you format. Always check the final print PDF in KDP's own previewer before publishing.</p></details>
 
-        <details class="reveal"><summary>Is there a subscription or in-app upgrade?</summary><p>No. Tynkr Inkpress is coming soon to the Microsoft Store as a one-time purchase with every edition, font pairing, border option and export format included. There are no in-app purchases, no license keys to enter and no recurring billing; updates arrive through the Microsoft Store.</p></details>
+        <details class="reveal"><summary>Is there a subscription or in-app upgrade?</summary><p>No. Tynkr Inkpress is coming soon to the Microsoft Store as a one-time purchase with every edition, font pairing, border option and export format included. Bug fixes are always free; major version upgrades are a separate purchase. There are no in-app purchases, no license keys to enter and no recurring billing; updates arrive through the Microsoft Store.</p></details>
       </div>
     </div>
   </section>
@@ -392,16 +392,22 @@
   <!-- ===== BETA CTA ===== -->
   <section class="closing" id="beta" data-screen-label="Beta signup">
     <div class="wrap">
-      <h2 class="reveal">Want to know when <span class="em">Inkpress</span> launches?<br>We'll send one email.</h2>
-      <p class="reveal">Coming soon to the Microsoft Store. Join the Tynkr list on Substack — we'll tell you the day it ships, and share what we're building along the way.</p>
+      <h2 class="reveal">Get notified when <span class="em">Inkpress</span> launches.</h2>
+      <p class="reveal">Coming soon to the Microsoft Store. Enter your email to continue to the Tynkr Tools &amp; Co list on Substack — we'll notify you when Inkpress ships and share build updates along the way.</p>
       <form class="beta-form reveal" id="beta-form">
         <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address">
-        <input type="hidden" name="app" value="inkpress">
-        <button class="btn primary" type="submit">Request invite <span class="arr">→</span></button>
+        <button class="btn primary" type="submit">Notify me on Substack <span class="arr">→</span></button>
       </form>
-      <p class="form-done" id="form-done">✓ You're on the list. One email, when it's ready. That's it.</p>
-      <p class="form-err" id="form-err">Something went wrong — nothing was sent. Please try again, or email <a href="mailto:support@builtbyjoshstudio.com">support@builtbyjoshstudio.com</a>.</p>
-      <p class="form-note">Free on Substack · one-click unsubscribe anytime</p>
+      <p class="form-note">Opens Substack with your email pre-filled · confirm once to join · free, unsubscribe anytime</p>
+      <aside class="live-bridge reveal" aria-label="Use live tools today">
+        <span class="live-bridge__eyebrow">Need it today?</span>
+        <h3>Explore Josh's writing site and free creator utilities</h3>
+        <p>While Inkpress prepares for launch, visit Josh's indie-author site for J.S. Warden's novels (with free Chapter One previews) and free browser-local writing &amp; tabletop tools.</p>
+        <div class="live-bridge__links">
+          <a class="btn primary" href="https://writing.builtbyjoshstudio.com/">Visit Writing &amp; Books Hub →</a>
+          <a class="btn ghost" href="https://writing.builtbyjoshstudio.com/tabletop/">Free Tabletop &amp; Writing Tools →</a>
+        </div>
+      </aside>
     </div>
   </section>
 
@@ -444,7 +450,7 @@
             <img data-appfb="forge" src="/assets/tynkr-forge-300.png" alt="Tynkr Forge icon" width="300" height="300">
             <div><span class="name">Tynkr Forge</span><span class="os">Small Business OS</span></div>
           </div>
-          <p class="desc">Inventory, orders and invoicing, with no monthly fee.</p>
+          <p class="desc">Inventory, POs, CRM, proposals, PDF invoices, projects, contracts, and expenses — no monthly fee.</p>
         </a>
       </div>
     </div>

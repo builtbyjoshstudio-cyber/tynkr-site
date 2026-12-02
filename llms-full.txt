@@ -32,7 +32,7 @@ This site (`tynkr.builtbyjoshstudio.com`) covers the desktop apps only. Broader 
 - [Tynkr Ledger — Personal Finance OS](https://tynkr.builtbyjoshstudio.com/ledger/): Personal finance on your own disk: transactions, budgets, bills, debt payoff, net worth. Local-first Windows app — no cloud, no accounts, no subscription.
 - [Tynkr Vault — Second Brain OS](https://tynkr.builtbyjoshstudio.com/vault/): Notes in plain Markdown files you own, with tasks, weekly reviews, and typo-tolerant search. Local-first Windows app — no cloud or subscription.
 - [Tynkr Hearth — Homebuyer OS](https://tynkr.builtbyjoshstudio.com/hearth/): Map your home purchase on your own PC: mortgage math, loan comparison, cash-to-close, roadmap, and document checklist. Local-first Windows app.
-- [Tynkr Forge — Small Business OS](https://tynkr.builtbyjoshstudio.com/forge/): Inventory, orders and invoicing for a small shop, with no monthly fee — one local-first Windows app. No cloud, no accounts, no subscription. Features, in order: inventory with stock levels and reorder targets, vendors and purchase orders, customer CRM and sales pipeline, proposals, PDF invoices, projects and time tracking, financial dashboard, contracts, expenses with receipts, and reminders.
+- [Tynkr Forge — Small Business OS](https://tynkr.builtbyjoshstudio.com/forge/): Inventory, purchase orders, CRM, proposals, PDF invoices, projects, contracts, and expenses — one local-first Windows app for solo owners, with no monthly fee. No cloud, no accounts, no subscription. Features, in order: inventory with stock levels and reorder targets, vendors and purchase orders, customer CRM and sales pipeline, proposals, PDF invoices and recurring invoice templates, projects and time tracking, financial dashboard, contracts, expenses with receipts, reminders, and several businesses in one app.
 - [Tynkr Inkpress — Book Formatting](https://tynkr.builtbyjoshstudio.com/inkpress/): Format manuscripts into EPUB 3 ebooks, KDP paperback print PDFs, and author-site web pages with live previews. Local-first Windows desktop app with Clean, Styled, and three framed editions (Ashveil, Systemfall, Sootline).
 
 ## Suite FAQs
@@ -113,8 +113,8 @@ A: It stays yours. Your JSON files and property photos stay in your data folder 
 
 ### Tynkr Forge
 URL: https://tynkr.builtbyjoshstudio.com/forge/
-What it is: Inventory, orders and invoicing for a small shop, with no monthly fee — one local-first Windows app. No cloud, no accounts, no subscription.
-Features, in order: inventory with stock levels and reorder targets, vendors and purchase orders, customer CRM and sales pipeline, proposals, PDF invoices, projects and time tracking, financial dashboard, contracts, expenses with receipts, and reminders.
+What it is: Inventory, purchase orders, CRM, proposals, PDF invoices, projects, contracts, and expenses — one local-first Windows app for solo owners, with no monthly fee. No cloud, no accounts, no subscription.
+Features, in order: inventory with stock levels and reorder targets, vendors and purchase orders, customer CRM and sales pipeline, proposals, PDF invoices and recurring invoice templates, projects and time tracking, financial dashboard, contracts, expenses with receipts, reminders, and several businesses in one app.
 Platform: Windows · category: BusinessApplication · status: in development (not yet released); pay-once model (one-time purchase when it ships).
 Q: Can Forge send invoices by email?
 A: Forge generates the invoice as a PDF you send however you already email — it doesn’t send mail itself or route your client data through any server.
@@ -142,7 +142,7 @@ A: Windows 10 version 2004 (build 19041) or later on 64-bit (x64) Windows, with 
 Q: Does Inkpress write, edit, or build full paperback cover wraps?
 A: No. Inkpress lays out your book — it does not write, edit or proofread your prose, and it does not create full wraparound paperback covers. It can generate a typographic ebook cover from your title and author (or use your own JPG, PNG or SVG cover), and gives you estimated page count, spine width and inside gutter while you format. Always check the final print PDF in KDP's own previewer before publishing.
 Q: Is there a subscription or in-app upgrade?
-A: No. Tynkr Inkpress is coming soon to the Microsoft Store as a one-time purchase with every edition, font pairing, border option and export format included. There are no in-app purchases, no license keys to enter and no recurring billing; updates arrive through the Microsoft Store.
+A: No. Tynkr Inkpress is coming soon to the Microsoft Store as a one-time purchase with every edition, font pairing, border option and export format included. Bug fixes are always free; major version upgrades are a separate purchase. There are no in-app purchases, no license keys to enter and no recurring billing; updates arrive through the Microsoft Store.
 
 ## Shared contract
 
