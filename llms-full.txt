@@ -32,7 +32,7 @@ This site (`tynkr.builtbyjoshstudio.com`) covers the desktop apps only. Broader 
 - [Tynkr Ledger — Personal Finance OS](https://tynkr.builtbyjoshstudio.com/ledger/): Windows 10/11 (64-bit) personal finance app on your own disk. Personal/household use only — not financial, tax, or legal advice.
 - [Tynkr Vault — Second Brain OS](https://tynkr.builtbyjoshstudio.com/vault/): Windows 10/11 (64-bit) local Markdown vault, tasks, search, version history, and ZIP backups. Personal/household use — not a compliance system of record.
 - [Tynkr Hearth — Homebuyer OS](https://tynkr.builtbyjoshstudio.com/hearth/): Windows 10/11 (64-bit) homebuyer planning app. Estimates only; personal/household use only — not a lender, broker, attorney, or financial/tax advisor.
-- [Tynkr Forge — Small Business OS](https://tynkr.builtbyjoshstudio.com/forge/): Single-user Windows 10/11 (64-bit) business app (USD only; no real-time collaboration or mobile companion app). Internal operations of businesses you own or operate; not accounting, tax, or legal advice, or an audit-ready system of record.
+- [Tynkr Forge — Small Business OS](https://tynkr.builtbyjoshstudio.com/forge/): Single-user Windows 10/11 (64-bit) business app (USD only; no real-time collaboration). Internal operations of businesses you own or operate; not accounting, tax, or legal advice, or an audit-ready system of record.
 - [Tynkr Inkpress — Book Formatting](https://tynkr.builtbyjoshstudio.com/inkpress/): Windows 10/11 (64-bit) manuscript formatting app (English-language UI only). 100% user ownership (embedded SIL OFL fonts cannot be sold standalone).
 
 ## Suite FAQs
@@ -113,14 +113,14 @@ A: Open Data & Reports inside Hearth to export CSV files or create and restore a
 
 ### Tynkr Forge (v1.1.1 — Store Build)
 URL: https://tynkr.builtbyjoshstudio.com/forge/
-What it is: CRM (customers & activities), Sales Pipeline, Proposals & Quotes, Projects & Time, Inventory (barcode/SKU lookup), Vendors, Purchase Orders, Invoices (recurring, PDF/print), Financial Dashboard, Planning & Goals (budgets, tax reserves, close periods), Calendar & Tasks, Reports & Export (CSV/PDF/packets), Marketing (campaigns), Launch Planner, Knowledge Base, Document Vault, Settings, selectable live data folder + ZIP backup/restore + app lock + optional AES-256-GCM. USD only; single-user Windows desktop app (no real-time collaboration or mobile companion app). Internal operations of businesses you own or operate; not accounting/tax/legal advice or an audit-ready system of record.
+What it is: CRM (customers & activities), Sales Pipeline, Proposals & Quotes, Projects & Time, Inventory (barcode/SKU lookup), Vendors, Purchase Orders, Invoices (recurring, PDF/print), Financial Dashboard, Planning & Goals (budgets, tax reserves, close periods), Calendar & Tasks, Reports & Export (CSV/PDF/packets), Marketing (campaigns), Launch Planner, Knowledge Base, Document Vault, Settings, selectable live data folder + ZIP backup/restore + app lock + optional AES-256-GCM. USD only; single-user Windows desktop app (no real-time collaboration). Internal operations of businesses you own or operate; not accounting/tax/legal advice or an audit-ready system of record.
 Platform: Windows 10/11 (64-bit) · category: BusinessApplication · status: in development (not yet released); one-time Microsoft Store purchase, single complete tier.
 Q: Can Forge send invoices by email or process payments?
 A: No. Forge generates recurring or one-off invoices as PDF or print documents (USD only) that you send yourself through your own email — it makes no network calls of its own, does not send email, and does not process payments.
 Q: Where does my business data live?
 A: Inside a selectable live data folder and Document Vault on your Windows PC, with ZIP backup & restore built in. Windows may auto-sync Documents to OneDrive unless you pick another folder. You can turn on app lock plus optional zero-knowledge AES-256-GCM encryption (using your password and a one-time 64-character recovery key) — if you lose both, your encrypted data is unrecoverable.
-Q: Is Forge single-user, and is there a mobile companion?
-A: Forge is a single-user Windows desktop app built for internal operations of businesses you own or operate (USD only) — there is no real-time collaboration or mobile companion app. Use built-in ZIP backup & restore when moving or archiving your workspace.
+Q: Is Forge single-user?
+A: Forge is a single-user Windows desktop app built for internal operations of businesses you own or operate (USD only) — there is no real-time collaboration. Use built-in ZIP backup & restore when moving or archiving your workspace.
 Q: Is there a subscription?
 A: No. Forge is a one-time Microsoft Store purchase — a single complete tier with every view unlocked, no accounts, no sign-in, no ads, no in-app purchases, and no free trials. Updates arrive through the Microsoft Store.
 Q: How does Forge handle internet access?
