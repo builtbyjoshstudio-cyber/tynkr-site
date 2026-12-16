@@ -15,7 +15,7 @@ Built by Josh Studio LLC, which publishes its products under the Tynkr Tools & C
   - **Tynkr Ledger, Vault, Hearth, and Forge:** Windows 10/11 64-bit (x64) desktop apps that make zero network calls of their own (Microsoft handles Store purchase, licensing, and updates). Data is stored in ordinary files in a folder you choose (note: Windows may auto-sync Documents to OneDrive unless you pick another folder; bring-your-own file sync is supported). App lock plus optional zero-knowledge AES-256-GCM encryption (password + one-time 64-character recovery key) is available — if both are lost, encrypted data is unrecoverable.
   - **Tynkr Inkpress:** Windows 10/11 64-bit (x64, Windows 10 v2004 build 19041 or later) desktop app with English-language UI only and no accounts, telemetry, analytics, or crash reports sent to Built by Josh Studio LLC. Its own code makes no network calls except downloading remote web-linked images during print PDF export (use local images to avoid any connection); it uses Microsoft Edge WebView2 (which includes SmartScreen) and local Microsoft Edge or Google Chrome with Paged.js for print PDF export. Files in `Documents\Tynkr Inkpress` and per-book `.inkpress.json` sidecars are not encrypted and have no password lock (protected by your Windows account).
 
-This site (`tynkr.builtbyjoshstudio.com`) covers the desktop apps only. Broader studio products (Notion OS templates, Excel/Google Sheets workbooks, guided print planners, zodiac art, books, and cookbook) live at `builtbyjoshstudio.com`. Fuller file for this site: https://tynkr.builtbyjoshstudio.com/llms-full.txt.
+This site (`tynkr.builtbyjoshstudio.com`) covers the desktop apps only. Broader studio products (Notion OS templates, Excel/Google Sheets workbooks, guided print planners, books, and cookbook) live at `builtbyjoshstudio.com`. Fuller file for this site: https://tynkr.builtbyjoshstudio.com/llms-full.txt.
 
 ## The apps
 
@@ -33,7 +33,7 @@ This site (`tynkr.builtbyjoshstudio.com`) covers the desktop apps only. Broader 
 
 ## Beyond the suite
 
-- [Built by Josh Studio](https://builtbyjoshstudio.com/): Parent studio — Notion templates, spreadsheet workbooks, guided planners, zodiac art, books, cookbook.
+- [Built by Josh Studio](https://builtbyjoshstudio.com/): Parent studio — Notion templates, spreadsheet workbooks, guided planners, books, cookbook.
 - [Kitchen & cooking tools](https://cooking.builtbyjoshstudio.com/tools/): Free browser calculators for the kitchen.
 - [Money & business tools](https://tools.builtbyjoshstudio.com/money/): Free browser calculators for personal finance and small business.
 - [Tabletop & RPG tools](https://writing.builtbyjoshstudio.com/tabletop/): Free browser tools for game night — initiative tracker, dice roller, session notes, generators, wargame scorer.
